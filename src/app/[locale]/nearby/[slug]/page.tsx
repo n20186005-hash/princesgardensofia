@@ -53,7 +53,7 @@ export default async function GuidePage({ params }: Props) {
   const { locale, slug } = await params;
   setRequestLocale(locale);
   const place = findPlace(slug);
-  const { name, intro, tip } = place[locale];
+  const { name, intro, tip, detail, look, walk, photoTip, faq } = place[locale];
   const copy = nearbyCopy[locale];
   const kind = place.kind as Kind;
   const map = guideMap(place);
@@ -74,7 +74,7 @@ export default async function GuidePage({ params }: Props) {
   const station = visit?.station ?? group.station;
   const hours = visit?.hours?.[locale] ?? (indoors ? copy.venueHours : kind === 'church' ? copy.worshipHours : copy.publicHours);
   const fee = visit?.fee?.[locale] ?? (kind === 'market' ? copy.publicFee : indoors ? copy.venueFee : kind === 'church' ? copy.worshipFee : kind === 'exterior' ? copy.exteriorFee : copy.publicFee);
-  const approach = <>{copy.approach} <bdi>{place.address}</bdi>.</>;
+  const mapLabel = copy.mapTo.replace("{name}", name);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'TouristAttraction',
@@ -108,15 +108,29 @@ export default async function GuidePage({ params }: Props) {
             <p className="mt-4 max-w-2xl text-lg">{intro}</p>
             <p className="mt-4 text-sm">{hours}</p>
             <div className="mt-4 flex flex-wrap gap-3">
-              <a className="rounded-full bg-white/20 px-4 py-2" href={map}>{copy.map}</a>
+              <a className="rounded-full bg-white/20 px-4 py-2" href={map}>{mapLabel}</a>
               <a className="rounded-full bg-white/20 px-4 py-2" href="#reviews">{copy.reviews}</a>
             </div>
           </div>
         </section>
         <div className="mx-auto max-w-5xl px-6 pb-12">
-          <GuideSection title={copy.about}>
-            {venue?.operator && <p className="mb-3"><strong>{copy.operator}</strong> · {venue.operator[locale]}</p>}
-            <p>{place[locale].detail}</p>
+          <GuideSection title={copy.aboutPlace.replace("{name}", name)}>
+            <div className="rounded-xl border p-5 sm:p-6" style={{ background: 'var(--bg-tertiary)', borderColor: 'var(--border-color)' }}>
+              <h3 className="mb-2 font-display text-lg font-semibold">{copy.management}</h3>
+              {venue?.operator ? (
+                <p className="mb-3">{venue.operator[locale]} · <a className="underline" href={source}>{copy.source}</a></p>
+              ) : (
+                <p className="mb-3">{copy.venueInfo} <a className="underline" href={source}>{copy.source}</a></p>
+              )}
+              <p>{detail}</p>
+            </div>
+          </GuideSection>
+          <GuideSection title={copy.historyAndLook}>
+            <p>{look}</p>
+            {source !== place.source && <a className="mt-2 inline-block underline" href={place.source}>{copy.historySource}</a>}
+          </GuideSection>
+          <GuideSection title={copy.visitTip}>
+            <p>{tip}</p>
           </GuideSection>
           <GuideSection title={copy.basics}>
             <dl className="grid gap-5 sm:grid-cols-3">
@@ -128,19 +142,19 @@ export default async function GuidePage({ params }: Props) {
           <GuideSection title={copy.hours}><p>{hours}</p><a className="underline" href={source}>{copy.source}</a></GuideSection>
           <GuideSection title={copy.tickets}><p>{fee}</p></GuideSection>
           <GuideSection title={copy.transport}>
-            <p>{station ? `${copy.metro} · ${station}.` : copy.cityAccess}</p>
-            <p className="mt-2">{approach}</p>
-            <a className="underline" href="https://www.metropolitan.bg/en/scheme/metro-map"> {copy.transit}</a>
+            <p>{walk[0]}</p>
+            {station && <p className="mt-2">{copy.metro} · <bdi>{station}</bdi></p>}
+            <p className="mt-2"><bdi>{place.address}</bdi> · <a href={map} className="underline">{mapLabel}</a></p>
+            <a className="underline" href="https://www.metropolitan.bg/en/scheme/metro-map">{copy.transit}</a>
           </GuideSection>
           <GuideSection title={copy.route}>
             <ol className="list-decimal space-y-2 pl-5">
-              <li>{approach}</li>
-              <li>{tip}</li>
-              <li>{copy.next} {paired}.</li>
+              {walk.map((step) => <li key={step}>{step}</li>)}
             </ol>
+            <p className="mt-4">{copy.next} {paired}.</p>
           </GuideSection>
           <GuideSection title={copy.photography}>
-            <p>{tip}</p>
+            <p>{photoTip}</p>
             {place.photo && <a className="mt-2 inline-block underline" href={place.photo}>{copy.photo}</a>}
           </GuideSection>
           <div id="reviews" className="scroll-mt-20">
@@ -150,7 +164,7 @@ export default async function GuidePage({ params }: Props) {
           </div>
           <GuideSection title={copy.faq}>
             <dl className="space-y-4">
-              {[[copy.arrive, approach], [copy.cost, fee], [copy.timing, hours], [copy.photoQ, tip], [copy.combine, paired]].map(([question, answer], questionIndex) => (
+              {[[faq.question, faq.answer], [copy.cost, fee], [copy.timing, hours], [copy.arrive, <a className="underline" href={map}>{mapLabel}</a>], [copy.combine, paired]].map(([question, answer], questionIndex) => (
                 <div key={questionIndex}><dt className="font-semibold">{question}</dt><dd>{answer}</dd></div>
               ))}
             </dl>

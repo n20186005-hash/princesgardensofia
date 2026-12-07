@@ -19,7 +19,7 @@ export function nearbyAlternates(locale: Locale, path: string) {
 }
 
 export function guideMap(place: NearbyPlace) {
-  const query = encodeURIComponent(`${place.bg.name}, ${place.address}, София`);
+  const query = encodeURIComponent(`${place.bg.name}, ${place.mapArea}, София, България`);
   return `https://www.google.com/maps/search/?api=1&query=${query}`;
 }
 
@@ -31,6 +31,15 @@ export const groups = [
 ];
 
 export const venueInfo: Partial<Record<string, { url: string; operator?: Record<Locale, string> }>> = {
+  'eagles-bridge': { url: 'https://www.sofia.bg/en', operator: { en: "For issues on the public bridge or surrounding pavements, contact Sofia Municipality.", bg: "За сигнали за обществения мост и прилежащите тротоари се обръщайте към Столичната община.", zh: "桥梁和周边公共步道的使用或维护问题，可向索菲亚市政府咨询。" } },
+  'lions-bridge': { url: 'https://www.sofia.bg/en', operator: { en: "The bridge forms part of the public street network. Sofia Municipality is the contact for issues in the surrounding public space.", bg: "Мостът е част от обществената улична мрежа. За сигнали за околното обществено пространство се обръщайте към Столичната община.", zh: "狮桥属于城市公共道路；桥区公共空间的问题可向索菲亚市政府反映。" } },
+  'doctors-garden': { url: 'https://inspectorat-so.org/documents/%D1%87%D0%B5%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B8-%D0%B2%D1%8A%D0%BF%D1%80%D0%BE%D1%81%D0%B8', operator: { en: "For upkeep of this public garden, use Sofia Municipality’s green-space reporting route.", bg: "За поддръжката на обществената градина използвайте общинския ред за сигнали за зелени площи.", zh: "医生花园是公共绿地，园内维护问题可通过索菲亚市政府的绿地渠道反映。" } },
+  'city-garden': { url: 'https://visitsofia.bg/en/cityinfrastructure/what-to-see/green-sofia', operator: { en: "Sofia’s municipal tourism service lists the garden as a public green space. Performances in the adjoining theatre are organised by the theatre.", bg: "Общинската туристическа служба представя градината като обществена зелена площ. Представленията в съседната сграда се организират от театъра.", zh: "市旅游部门将城市花园列为公共绿地。旁边剧院的演出由剧院单独组织。" } },
+  'slaveykov-square': { url: 'https://www.sofia.bg/en', operator: { en: "Use Sofia Municipality for public-space enquiries and the city transport service for tram operations.", bg: "За общественото пространство се обръщайте към Столичната община, а за трамваите — към градския транспорт.", zh: "广场公共空间事务可向索菲亚市政府咨询，电车运行信息由城市交通方面发布。" } },
+  'tsar-liberator-monument': { url: 'https://www.sofia.bg/web/tourism-in-sofia/home/-/asset_publisher/qAXfGNyYFXAc/content/pametnik-na-car-osvoboditel', operator: { en: "Sofia Municipality publishes the monument’s public visitor information. The monument is viewed from the public square.", bg: "Столичната община публикува информация за паметника. Той се разглежда от обществения площад.", zh: "索菲亚市政府发布纪念碑的公开游览资料。纪念碑可从公共广场观赏。" } },
+  'banya-bashi-mosque': { url: 'https://grandmufti.bg/bg/up-to-date/novini/9929-70.html', operator: { en: "The mosque is an active place of worship. Sofia’s regional mufti office is the local Muslim religious contact.", bg: "Джамията е действащ храм. Районното мюфтийство – София е местният контакт по религиозни въпроси.", zh: "清真寺仍用于礼拜，索菲亚地区穆夫提办公室是当地宗教事务联系机构。" } },
+  'saint-george-rotunda': { url: 'https://mitropolia-sofia.org/eparhya/svetini-za-poklonenie/', operator: { en: "The Sofia Orthodox Diocese lists the rotunda as a working place of worship. Check access notices at the church door.", bg: "Софийската света митрополия посочва ротондата сред действащите храмове. Вижте указанията за достъп при входа.", zh: "索菲亚东正教教区将圆堂列入宗教参访范围。堂内开放安排可查看教堂入口告示。" } },
+  'sveti-sedmochislenitsi': { url: 'https://mitropolia-sofia.org/', operator: { en: "This is a working Orthodox church. The church entrance posts notices about services and visitor access.", bg: "Това е действащ православен храм. При входа се обявяват богослуженията и условията за посещение.", zh: "这里仍是东正教礼拜场所，教堂入口可查看礼拜与访客开放安排。" } },
   'battenberg-mausoleum': {
     url: 'https://www.visitsofia.bg/en/cityinfrastructure/what-to-do/museums/alexander-i-battenberg-tomb',
     operator: { en: 'Regional History Museum – Sofia', bg: 'Регионален исторически музей – София', zh: '索菲亚地区历史博物馆' },
@@ -39,16 +48,47 @@ export const venueInfo: Partial<Record<string, { url: string; operator?: Record<
     url: 'https://www.sofia.bg/web/mayor-of-sofia/mc-parkove-i-gradski-gradini',
     operator: { en: 'Municipal Parks and City Gardens enterprise (maintained park section)', bg: 'ОП „Паркове и градски градини“ (поддържана паркова част)', zh: '索菲亚市公园与城市花园事业单位（负责其管辖园区的维护）' },
   },
-  'alexander-nevsky-cathedral': { url: 'https://www.cathedral.bg/' },
+  'alexander-nevsky-cathedral': {
+    url: 'https://www.cathedral.bg/en/visit-us',
+    operator: { en: 'The cathedral is directly under the Holy Synod of the Bulgarian Orthodox Church.', bg: 'Катедралата е пряко подчинена на Светия синод на Българската православна църква.', zh: '这座主教座堂直属保加利亚东正教会圣主教公会。' },
+  },
+  'saint-sophia-basilica': {
+    url: 'https://sofiahistorymuseum.bg/en/chain-offices/%E2%80%9Cst-sofia%E2%80%9D-basilica-archeological-level',
+    operator: { en: 'The underground archaeology exhibition is a branch of Regional History Museum – Sofia. Worship takes place in the church above.', bg: 'Подземната археологическа експозиция е обект на Регионалния исторически музей – София. В храма над нея се отслужват богослужения.', zh: '地下考古展由索菲亚地区历史博物馆管理。地面长堂继续用于礼拜。' },
+  },
+  'russian-church': {
+    url: 'https://svc.sofia.bg/en/web/sofia-municipality/w/russian-church-of-st-nicholas-the-miracle-maker',
+    operator: { en: 'The church is under the ecclesiastical jurisdiction of the Moscow Patriarchate.', bg: 'Храмът е под църковната юрисдикция на Московската патриаршия.', zh: '教堂在教务上属莫斯科牧首区管辖。' },
+  },
+  'sofia-synagogue': {
+    url: 'https://www.sofiasynagogue.com/en/contacts/',
+    operator: { en: 'The synagogue office handles visitor information and arrangements for attending services.', bg: 'Канцеларията на синагогата предоставя информация за посещения и урежда достъпа до богослужения.', zh: '犹太会堂办公室负责访客咨询和礼拜参访安排。' },
+  },
+  'central-market-hall': {
+    url: 'https://sofia-hali.bg/news/Tzentralni-hali-otvaryat-vrati-na-23-may/',
+    operator: { en: 'Kaufland Bulgaria restored the historic hall and operates its food market.', bg: '„Кауфланд България“ възстанови историческите Хали и управлява хранителния пазар в тях.', zh: '保加利亚 Kaufland 修复历史大厅，并经营其中的食品市场。' },
+  },
+  'saint-nedelya-cathedral': {
+    url: 'https://mitropolia-sofia.org/eparhya/svetini-za-poklonenie/',
+    operator: { en: 'Saint Nedelya is the metropolitan cathedral of the Sofia Orthodox Diocese.', bg: '„Света Неделя“ е митрополитският катедрален храм на Софийската епархия.', zh: '圣内德利娅是索菲亚东正教教区的主教座堂。' },
+  },
+  'largo': {
+    url: 'https://www.sofiahistorymuseum.bg/bg/obekti/kompleks-serdica',
+    operator: { en: 'Regional History Museum – Sofia publishes access information for Ancient Serdica beneath the Largo. The surface square is a separate public space.', bg: 'Регионалният исторически музей – София публикува условията за посещение на антична Сердика под Ларгото. Площадът отгоре е отделно обществено пространство.', zh: '索菲亚地区历史博物馆发布拉尔戈地下古塞尔迪卡遗址的参观信息，地面广场是独立公共空间。' },
+  },
+  'south-park': {
+    url: 'https://www.sofia.bg/w/7232540',
+    operator: { en: 'Sofia Municipality oversees park improvements, with work carried out by its Parks and City Gardens enterprise.', bg: 'Столичната община ръководи обновяването, а дейностите се изпълняват от ОП „Паркове и градски градини“.', zh: '索菲亚市政府负责公园更新，由市属公园与城市花园事业单位实施有关工作。' },
+  },
   'kvadrat-500': { url: 'https://nationalgallery.bg/visiting/kvadrat-500/', operator: { en: 'National Gallery', bg: 'Национална галерия', zh: '保加利亚国家美术馆' } },
   'national-gallery-palace': { url: 'https://nationalgallery.bg/visiting/the-palace/', operator: { en: 'National Gallery', bg: 'Национална галерия', zh: '保加利亚国家美术馆' } },
-  'national-library': { url: 'https://www.nationallibrary.bg/' },
+  'national-library': { url: 'https://www.nationallibrary.bg/', operator: { en: 'Saints Cyril and Methodius National Library', bg: 'Национална библиотека „Св. св. Кирил и Методий“', zh: '圣西里尔和美多德国家图书馆' } },
   'sofia-university': { url: 'https://www.uni-sofia.bg/', operator: { en: 'Sofia University St Kliment Ohridski', bg: 'Софийски университет „Св. Климент Охридски“', zh: '索菲亚圣克利门特·奥赫里德斯基大学' } },
-  'ivan-vazov-theatre': { url: 'https://nationaltheatre.bg/' },
+  'ivan-vazov-theatre': { url: 'https://nationaltheatre.bg/', operator: { en: 'Ivan Vazov National Theatre', bg: 'Народен театър „Иван Вазов“', zh: '伊凡·瓦佐夫国家剧院' } },
   'natural-history-museum': { url: 'https://www.nmnhs.com/website-help-en.html', operator: { en: 'Bulgarian Academy of Sciences', bg: 'Българска академия на науките', zh: '保加利亚科学院' } },
   'archaeological-museum': { url: 'https://naim.bg/', operator: { en: 'National Archaeological Institute with Museum, Bulgarian Academy of Sciences', bg: 'Национален археологически институт с музей при БАН', zh: '保加利亚科学院国家考古研究所暨博物馆' } },
   'central-mineral-baths': { url: 'https://www.sofiahistorymuseum.bg/', operator: { en: 'Regional History Museum – Sofia', bg: 'Регионален исторически музей – София', zh: '索菲亚地区历史博物馆' } },
-  'national-palace-of-culture': { url: 'https://www.ndk.bg/' },
+  'national-palace-of-culture': { url: 'https://www.ndk.bg/', operator: { en: 'National Palace of Culture operates the indoor event venue.', bg: 'Националният дворец на културата управлява залите за събития.', zh: '国家文化宫负责室内活动场馆的运营。' } },
   'earth-and-man-museum': {
     url: 'https://visitsofia.bg/en/cityinfrastructure/what-to-see/museums/earth-and-man-national-museum',
     operator: { en: 'Earth and Man National Museum', bg: 'Национален музей „Земята и хората“', zh: '地球与人类国家博物馆' },
@@ -88,6 +128,15 @@ export const visitDetails: Partial<Record<string, { hours?: Record<Locale, strin
       zh: '参观按 15 分钟分时段入场。组织团体须提前确认预约。散客和不超过 5 人的小组也可现场询问余位。',
     },
   },
+  'alexander-nevsky-cathedral': {
+    hours: { en: 'Daily 07:00–19:00. See the cathedral’s service schedule if visiting the interior.', bg: 'Всеки ден 07:00–19:00 ч. За интериора вижте богослужебния график.', zh: '每天 07:00–19:00 开放。参观堂内可先查看教堂礼拜时间。' },
+  },
+  'sofia-synagogue': {
+    hours: { en: 'Sunday–Thursday 09:00–17:00; Friday 09:00–15:00. Closed to visitors on Bulgarian public holidays and Jewish holidays.', bg: 'Неделя–четвъртък 09:00–17:00 ч.; петък 09:00–15:00 ч. Затворена за посетители на българските официални и еврейските празници.', zh: '周日至周四 09:00–17:00，周五 09:00–15:00。保加利亚法定节假日及犹太节日暂停接待访客。' },
+    fee: { en: 'The synagogue and The Niche exhibition ticket is €10 for an individual adult visitor.', bg: 'Индивидуалният билет за синагогата и изложбата „Нишата“ е 10 евро.', zh: '会堂与「壁龛」展览的成人个人票为 10 欧元。' },
+  },
+  'eagles-bridge': { station: 'Orlov Most (Орлов мост)' },
+  'borisova-gradina': { station: 'Orlov Most (Орлов мост)' },
   'lions-bridge': { station: 'Lavov Most (Лъвов мост)' },
   'earth-and-man-museum': { station: 'European Union (Европейски съюз)' },
 };
