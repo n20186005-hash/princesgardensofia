@@ -9,6 +9,8 @@
     "cta": "Обратно към началото"
   },
   "header": {
+    "switchLanguage": "Смяна на езика",
+    "toggleTheme": "Смяна на цветовата тема",
     "home": "Начало",
     "gallery": "Галерия",
     "reviews": "Отзиви",
@@ -336,7 +338,7 @@
     "officialPortalLabel": "портала Visit Sofia (София туризъм)"
   },
   "footer": {
-    "brandName": "Княжеска градина (Prince's Garden)",
+    "brandName": "Княжеска градина",
     "brandSubtitle": "Парк · София, България",
     "contactTitle": "Адрес и контакт",
     "rights": "© 2026 Независим туристически проект · Всички права запазени.",

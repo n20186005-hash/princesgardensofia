@@ -9,6 +9,8 @@
     "cta": "Back to Home"
   },
   "header": {
+    "switchLanguage": "Switch language",
+    "toggleTheme": "Toggle theme",
     "home": "Home",
     "gallery": "Gallery",
     "reviews": "Reviews",
@@ -345,7 +347,7 @@
     "officialPortalLabel": "Sofia City Tourism Portal (Visit Sofia)"
   },
   "footer": {
-    "brandName": "Prince's Garden (Княжеска градина)",
+    "brandName": "Prince's Garden",
     "brandSubtitle": "Park · Sofia, Bulgaria",
     "contactTitle": "Address & Contact",
     "rights": "© 2026 Independent Tourism Research Project · All Rights Reserved.",

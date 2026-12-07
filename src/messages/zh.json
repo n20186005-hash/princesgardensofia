@@ -9,6 +9,8 @@
     "cta": "返回首页"
   },
   "header": {
+    "switchLanguage": "切换语言",
+    "toggleTheme": "切换配色主题",
     "home": "首页",
     "gallery": "图库",
     "reviews": "评价",
@@ -345,7 +347,7 @@
     "officialPortalLabel": "索非亚城市旅游门户（Visit Sofia）"
   },
   "footer": {
-    "brandName": "太子花园（Prince's Garden）",
+    "brandName": "太子花园",
     "brandSubtitle": "公园 · 索非亚，保加利亚",
     "contactTitle": "地址与联系方式",
     "rights": "© 2026 独立旅游研究项目 · 保留所有权利。",

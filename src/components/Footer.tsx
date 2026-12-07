@@ -3,6 +3,7 @@ import { site } from '@/config/site';
 
 export default function Footer() {
   const t = useTranslations('footer');
+  const info = useTranslations('basicInfo');
   const locale = useLocale();
   const prefix = `/${locale}`;
 
@@ -32,7 +33,7 @@ export default function Footer() {
                   <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                   <circle cx="12" cy="10" r="3" />
                 </svg>
-                <span>{`${site.streetAddress}, ${site.postalCode} ${site.city}, ${site.country}`}</span>
+                <span>{info('addressValue')}</span>
               </p>
               <a
                 href={`tel:${site.telephone}`}

@@ -20,6 +20,13 @@
       "faq": {
         "question": "Can I walk straight onto the bridge from Prince’s Garden?",
         "answer": "Use the marked crossing at the junction, then continue on the bridge pavement."
+      },
+      "address": "Perlovska River crossing at Tsarigradsko Shose",
+      "highlight": "A bronze eagle seen from each corner",
+      "notice": "There is road traffic on the bridge. Use the signals to change sides and photograph from the footway.",
+      "planningFaq": {
+        "question": "What is the best way to continue into the park?",
+        "answer": "Head to the south side of Tsarigradsko Shose using the crossings. The northern entrance to Borisova Gradina is beside the junction."
       }
     },
     "bg": {
@@ -37,6 +44,13 @@
       "faq": {
         "question": "Мога ли да стигна пеша направо от Княжеската градина?",
         "answer": "Използвайте обозначената пешеходна пътека при кръстовището, после продължете по тротоара на моста."
+      },
+      "address": "Мост над Перловската река при бул. „Цариградско шосе“",
+      "highlight": "Бронзовите орли от четирите ъгъла",
+      "notice": "По моста има автомобилно движение. Сменяйте страната на светофара и снимайте от тротоара.",
+      "planningFaq": {
+        "question": "Как да продължа към парка?",
+        "answer": "Пресечете към южната страна на бул. „Цариградско шосе“. Северният вход на Борисовата градина е при кръстовището."
       }
     },
     "zh": {
@@ -54,6 +68,13 @@
       "faq": {
         "question": "从太子花园能直接步行上桥吗？",
         "answer": "先走路口标线处的人行横道，再沿桥上的人行道通行。"
+      },
+      "address": "察里格勒大道与佩尔洛夫斯卡河交会处",
+      "highlight": "从四个桥角分别观察青铜鹰",
+      "notice": "桥上车流密集。需要换边时走信号灯控制的横道，拍照留在人行道上。",
+      "planningFaq": {
+        "question": "过桥后怎样接鲍里斯花园？",
+        "answer": "沿横道到察里格勒大道南侧，路口旁就是鲍里斯花园北入口。"
       }
     },
     "mapArea": "Перловска река, бул. Цариградско шосе"
@@ -79,6 +100,13 @@
       "faq": {
         "question": "Is this a good short stop between museums?",
         "answer": "Yes. A loop around the memorial and a bench break fit between the university and cathedral quarter."
+      },
+      "address": "At Shipka and Oborishte streets",
+      "highlight": "Stone memorial, shady paths and a bench break",
+      "notice": "Follow the paths around the monument and leave the stone blocks undisturbed.",
+      "planningFaq": {
+        "question": "Which side is better for a stop after the National Library?",
+        "answer": "Use the Shipka Street approach for a short loop that brings you back toward the library."
       }
     },
     "bg": {
@@ -96,6 +124,13 @@
       "faq": {
         "question": "Подходяща ли е градината за кратка спирка между музеите?",
         "answer": "Да. Обиколката на паметника и почивка на пейка се вписват в маршрута между университета и катедралния квартал."
+      },
+      "address": "При улиците „Шипка“ и „Оборище“",
+      "highlight": "Каменният паметник, сенчестите алеи и пейките",
+      "notice": "Следвайте алеите около паметника и пазете каменните блокове.",
+      "planningFaq": {
+        "question": "Откъде да вляза след Националната библиотека?",
+        "answer": "Подходете от ул. „Шипка“ за кратка обиколка с връщане към библиотеката."
       }
     },
     "zh": {
@@ -113,6 +148,13 @@
       "faq": {
         "question": "适合当作两个博物馆之间的短暂停留吗？",
         "answer": "适合。绕纪念碑一圈和在长椅休息，可以接在大学与大教堂街区的步行行程中。"
+      },
+      "address": "希普卡街与奥博里什特街之间",
+      "highlight": "石砌纪念碑、林荫园径和长椅",
+      "notice": "沿纪念碑周围的步道走，别攀爬或踩踏有铭文的石块。",
+      "planningFaq": {
+        "question": "从国家图书馆走过来，哪个入口方便？",
+        "answer": "从希普卡街一侧入园，绕碑短走一圈即可返回图书馆方向。"
       }
     },
     "mapArea": "ул. Шипка и ул. Оборище"
@@ -138,6 +180,13 @@
       "faq": {
         "question": "How do I keep the walk short?",
         "answer": "Use the Lily Lake as your turnaround and return by the same broad avenue to Eagles Bridge."
+      },
+      "address": "Eagles Bridge entrance, Tsarigradsko Shose",
+      "highlight": "The transition from formal beds to wooded paths",
+      "notice": "Save the northern entrance before taking the smaller woodland paths. In low light, use the broad main avenue back.",
+      "planningFaq": {
+        "question": "Which landmark works for a short walk?",
+        "answer": "Turn around at the Lily Lake and retrace the broad approach to Eagles Bridge."
       }
     },
     "bg": {
@@ -155,6 +204,13 @@
       "faq": {
         "question": "Как да направя кратка разходка?",
         "answer": "Обърнете при Езерото с лилиите и се върнете по същата широка алея до Орлов мост."
+      },
+      "address": "Вход при Орлов мост, бул. „Цариградско шосе“",
+      "highlight": "Преходът от оформени насаждения към гористи алеи",
+      "notice": "Запазете северния вход на картата. При слаба светлина се върнете по широката главна алея.",
+      "planningFaq": {
+        "question": "Къде да обърна при кратка разходка?",
+        "answer": "Обърнете при Езерото с лилиите и се върнете по широката алея до Орлов мост."
       }
     },
     "zh": {
@@ -172,6 +228,13 @@
       "faq": {
         "question": "只想轻松走一小段，在哪里折返？",
         "answer": "以睡莲池为折返点，沿同一条宽阔步道返回鹰桥。"
+      },
+      "address": "察里格勒大道鹰桥旁北入口",
+      "highlight": "从规整园艺步入林荫大道",
+      "notice": "进入岔路较多的林区前，先保存北入口的位置。光线转暗时沿宽阔主径返回。",
+      "planningFaq": {
+        "question": "只走短程，可以把哪里当折返点？",
+        "answer": "到睡莲池折返，沿入园时的宽阔主径回到鹰桥。"
       }
     },
     "mapArea": "вход Орлов мост, бул. Цариградско шосе"
@@ -197,6 +260,13 @@
       "faq": {
         "question": "Can I see the main features without entering campus?",
         "answer": "Yes. The statues, steps and principal façade are readable from the street."
+      },
+      "address": "15 Tsar Osvoboditel Boulevard, Rectorate entrance",
+      "highlight": "The paired benefactor statues and curved frontage",
+      "notice": "This is a working university. Keep the main staircase clear and plan the stop around the street-facing exterior.",
+      "planningFaq": {
+        "question": "Is the metro exit the same as the university entrance?",
+        "answer": "No. Follow the exit marked for the Rectorate, then walk to the public pavement facing the main steps."
       }
     },
     "bg": {
@@ -214,6 +284,13 @@
       "faq": {
         "question": "Виждат ли се основните детайли без влизане в университета?",
         "answer": "Да. Статуите, стълбището и главната фасада се виждат от улицата."
+      },
+      "address": "Бул. „Цар Освободител“ 15, вход на Ректората",
+      "highlight": "Статуите на дарителите и извитата фасада",
+      "notice": "Университетът работи. Оставете главното стълбище свободно и разгледайте фасадата откъм улицата.",
+      "planningFaq": {
+        "question": "Изходът на метрото съвпада ли с входа на университета?",
+        "answer": "Не. Следвайте изхода към Ректората, после отидете до тротоара срещу главните стъпала."
       }
     },
     "zh": {
@@ -231,6 +308,13 @@
       "faq": {
         "question": "不进校园能看清主要细节吗？",
         "answer": "能。主立面、台阶和两尊雕像都可从街上看清。"
+      },
+      "address": "解放者沙皇大道 15 号，校本部正门",
+      "highlight": "成对的捐助者雕像和弧形立面",
+      "notice": "这里是正常办学的校舍。请从街边看外观，给师生留出正门台阶。",
+      "planningFaq": {
+        "question": "地铁出口和大学正门在同一个地方吗？",
+        "answer": "按校本部方向出站，再走到面对主楼大台阶的公共人行道。"
       }
     },
     "mapArea": "бул. Цар Освободител 15, главен вход"
@@ -256,6 +340,13 @@
       "faq": {
         "question": "Does the cathedral visit include the icon museum?",
         "answer": "The icon museum is in the crypt and has its own entrance and visiting arrangements."
+      },
+      "address": "Saint Alexander Nevsky Square",
+      "highlight": "Gilded central dome, layered arches and the icon museum in the crypt",
+      "notice": "Keep the nave aisles clear during services and follow the cathedral’s rules on interior photography.",
+      "planningFaq": {
+        "question": "What if I only have time for the exterior?",
+        "answer": "Walk from the main entrance to one side of the square so you can see how the smaller domes step down around the central dome."
       }
     },
     "bg": {
@@ -273,6 +364,13 @@
       "faq": {
         "question": "Включва ли посещението музея на иконите?",
         "answer": "Музеят е в криптата и има отделен вход и условия за посещение."
+      },
+      "address": "Пл. „Свети Александър Невски“",
+      "highlight": "Позлатеният купол, редовете арки и музеят в криптата",
+      "notice": "При богослужение оставете проходите свободни и спазвайте правилата за снимане в храма.",
+      "planningFaq": {
+        "question": "Ако имам време само за екстериора?",
+        "answer": "Минете от главния вход към страничната част на площада, за да видите как малките куполи слизат стъпаловидно около централния."
       }
     },
     "zh": {
@@ -290,6 +388,13 @@
       "faq": {
         "question": "教堂参观包含地下圣像馆吗？",
         "answer": "圣像馆在地下室，有独立入口和参观安排。"
+      },
+      "address": "亚历山大·涅夫斯基广场",
+      "highlight": "中央镀金穹顶、层叠拱券与地下圣像馆",
+      "notice": "碰上礼拜时给堂内通道留出空间，拍摄室内前先看教堂的摄影规则。",
+      "planningFaq": {
+        "question": "时间只够看外观，该怎么走？",
+        "answer": "从正门走到广场侧面，从侧方看小穹顶如何围绕中央穹顶逐级降低。"
       }
     },
     "mapArea": "пл. Свети Александър Невски"
@@ -315,6 +420,13 @@
       "faq": {
         "question": "Where are the older layers of the church visible?",
         "answer": "Visit the archaeology exhibition below the basilica for the ancient graves and remains of earlier churches."
+      },
+      "address": "2 Parizh Street, by the cathedral square",
+      "highlight": "The red-brick basilica above the eastern necropolis of Serdica",
+      "notice": "Allow a separate visit for the underground museum. It has its own access arrangements, separate from services upstairs.",
+      "planningFaq": {
+        "question": "How do I distinguish the two big churches on the square?",
+        "answer": "Saint Sofia is the low red-brick church. Alexander Nevsky is the larger building with gilded domes."
       }
     },
     "bg": {
@@ -332,6 +444,13 @@
       "faq": {
         "question": "Къде се виждат по-старите пластове на храма?",
         "answer": "В археологическата експозиция под базиликата са древните гробници и останките от по-ранни църкви."
+      },
+      "address": "Ул. „Париж“ 2, до катедралния площад",
+      "highlight": "Тухлената базилика над източния некропол на Сердика",
+      "notice": "Отделете самостоятелно време за подземния музей. Достъпът е отделен от богослуженията в храма.",
+      "planningFaq": {
+        "question": "Как да различа двата храма на площада?",
+        "answer": "„Света София“ е ниската тухлена църква. „Свети Александър Невски“ е по-големият храм с позлатени куполи."
       }
     },
     "zh": {
@@ -349,6 +468,13 @@
       "faq": {
         "question": "在哪里能看见较早的教堂遗迹？",
         "answer": "地下考古展览展示古墓和更早几座教堂的遗迹。"
+      },
+      "address": "巴黎街 2 号，大教堂广场旁",
+      "highlight": "古塞尔迪卡东墓地上方的红砖长堂",
+      "notice": "地下考古馆单独开放，请为它另留时间。地面教堂仍用于礼拜，按堂内指引参观。",
+      "planningFaq": {
+        "question": "广场旁两座教堂怎么认？",
+        "answer": "圣索菲亚大教堂是低矮的红砖建筑，体量较大并有金顶的是亚历山大·涅夫斯基大教堂。"
       }
     },
     "mapArea": "ул. Париж 2, до пл. Свети Александър Невски"
@@ -374,6 +500,13 @@
       "faq": {
         "question": "Is Kvadrat 500 in the former Royal Palace?",
         "answer": "It is a separate National Gallery site on 19th February Street, next to the cathedral quarter."
+      },
+      "address": "1 19th February Street",
+      "highlight": "The former State Printing House and gallery floors",
+      "notice": "Choose a few rooms at the start. Save the last part of your visit for the walk back to the entrance and coat collection if applicable.",
+      "planningFaq": {
+        "question": "What if my planned gallery stop is on Monday?",
+        "answer": "Use the cathedral quarter for an exterior walk and return to the gallery on a scheduled opening day."
       }
     },
     "bg": {
@@ -391,6 +524,13 @@
       "faq": {
         "question": "В бившия царски дворец ли е „Квадрат 500“?",
         "answer": "Това е отделна сграда на Националната галерия на ул. „19 февруари“, до катедралния квартал."
+      },
+      "address": "Ул. „19 февруари“ 1",
+      "highlight": "Бившата Държавна печатница и галерийните етажи",
+      "notice": "Изберете няколко зали в началото. Оставете време за връщане до изхода и гардероба, ако го ползвате.",
+      "planningFaq": {
+        "question": "Ако съм планирал галерията в понеделник?",
+        "answer": "Разгледайте катедралния квартал отвън и се върнете в галерията в работен ден."
       }
     },
     "zh": {
@@ -408,6 +548,13 @@
       "faq": {
         "question": "这家馆是在旧王宫里吗？",
         "answer": "它是国家美术馆的独立馆址，位于大教堂街区旁的二月十九日街。"
+      },
+      "address": "二月十九日街 1 号",
+      "highlight": "原国家印刷厂建筑群与分层展厅",
+      "notice": "一进馆就挑出几间重点展厅，离开展区前留出返回出口及取寄存物品的时间。",
+      "planningFaq": {
+        "question": "行程刚好排在周一怎么办？",
+        "answer": "可改走大教堂街区的外观路线，把馆内参观移到美术馆的开放日。"
       }
     },
     "mapArea": "ул. 19 февруари 1"
@@ -433,6 +580,13 @@
       "faq": {
         "question": "Where can I see the reliefs?",
         "answer": "Look around the pedestal from the square and keep clear of the carriageway."
+      },
+      "address": "National Assembly Square",
+      "highlight": "The reliefs below Alexander II’s equestrian statue",
+      "notice": "Keep to the pedestrian edge when examining the pedestal. The surrounding lanes are in use.",
+      "planningFaq": {
+        "question": "What else can I see without changing streets?",
+        "answer": "Look across the square to the historic parliament building, then continue toward the cathedral quarter by the marked crossings."
       }
     },
     "bg": {
@@ -450,6 +604,13 @@
       "faq": {
         "question": "Откъде се виждат релефите?",
         "answer": "Огледайте постамента от площада, без да навлизате в платното."
+      },
+      "address": "Пл. „Народно събрание“",
+      "highlight": "Релефите под конната статуя на Александър II",
+      "notice": "Стойте в пешеходната част, докато разглеждате постамента. Около площада има движение.",
+      "planningFaq": {
+        "question": "Какво друго мога да видя на същия площад?",
+        "answer": "Погледнете историческата сграда на парламента, после продължете към катедралата по обозначените пътеки."
       }
     },
     "zh": {
@@ -467,6 +628,13 @@
       "faq": {
         "question": "从哪里最容易看浮雕？",
         "answer": "从广场人行区域绕看底座，避开车道。"
+      },
+      "address": "国民议会广场",
+      "highlight": "亚历山大二世骑马像底座上的青铜浮雕",
+      "notice": "在广场人行区看底座，不要为了看细节进入通行车道。",
+      "planningFaq": {
+        "question": "同一广场还有什么值得看？",
+        "answer": "可对照广场另一侧的旧议会大楼，再沿标线过街前往大教堂街区。"
       }
     },
     "mapArea": "пл. Народно събрание"
@@ -492,6 +660,13 @@
       "faq": {
         "question": "Is there a large exhibition inside?",
         "answer": "Plan this as a short memorial visit and check the museum’s schedule for access."
+      },
+      "address": "81 Vasil Levski Boulevard",
+      "highlight": "A domed memorial within an enclosed garden",
+      "notice": "Use the numbered garden gate. Leave space for other visitors along the narrow entrance path.",
+      "planningFaq": {
+        "question": "What should I allow time for at the gate?",
+        "answer": "Read the entrance notice before going up the path, then take a moment to view the memorial from the front."
       }
     },
     "bg": {
@@ -509,6 +684,13 @@
       "faq": {
         "question": "Има ли голяма експозиция вътре?",
         "answer": "Предвидете кратко мемориално посещение и проверете музейния график."
+      },
+      "address": "Бул. „Васил Левски“ 81",
+      "highlight": "Куполният мемориал в оградена градина",
+      "notice": "Ползвайте номерираната градинска порта и оставете място за другите посетители по тясната алея.",
+      "planningFaq": {
+        "question": "Какво да направя при портата?",
+        "answer": "Прочетете указанията, преди да тръгнете по алеята, и огледайте мемориала отпред."
       }
     },
     "zh": {
@@ -526,6 +708,13 @@
       "faq": {
         "question": "馆内是大型展览吗？",
         "answer": "将它安排为一次短程纪念建筑参观，开放安排以历史博物馆公布为准。"
+      },
+      "address": "瓦西尔·列夫斯基大道 81 号",
+      "highlight": "围合庭园中的圆顶纪念建筑",
+      "notice": "从有门牌的庭园门进入，在较窄的入口步道给其他访客留出空间。",
+      "planningFaq": {
+        "question": "到门口后应该先做什么？",
+        "answer": "先读入口告示，再沿小径接近纪念建筑，在正面留几分钟观赏。"
       }
     },
     "mapArea": "бул. Васил Левски 81"
@@ -551,6 +740,13 @@
       "faq": {
         "question": "Can tourists use the reading rooms as a walk-in attraction?",
         "answer": "Plan the forecourt as the public stop. Check the library’s reader or exhibition rules for indoor access."
+      },
+      "address": "88 Vasil Levski Boulevard, forecourt",
+      "highlight": "Cyril and Methodius in front of the colonnade",
+      "notice": "Leave the staircase clear for readers. Use the forecourt for photos and the library’s own visitor information for exhibitions.",
+      "planningFaq": {
+        "question": "Where can I see the two figures together?",
+        "answer": "Stand in the forecourt far enough back for both figures and the columns behind them."
       }
     },
     "bg": {
@@ -568,6 +764,13 @@
       "faq": {
         "question": "Може ли турист да влезе направо в читалнята?",
         "answer": "Разгледайте площада и проверете правилата на библиотеката за читатели или изложби."
+      },
+      "address": "Бул. „Васил Левски“ 88, преден площад",
+      "highlight": "Кирил и Методий пред колонадата",
+      "notice": "Оставете стълбището свободно за читателите. Снимайте от площада и проверете изложбите в сайта на библиотеката.",
+      "planningFaq": {
+        "question": "Откъде се виждат двете фигури заедно?",
+        "answer": "Отстъпете на площада, за да включите и фигурите, и колоните зад тях."
       }
     },
     "zh": {
@@ -585,6 +788,13 @@
       "faq": {
         "question": "游客可以直接进阅览室参观吗？",
         "answer": "前庭可作为外观游览点；进馆前查看馆方对读者或展览访客的安排。"
+      },
+      "address": "瓦西尔·列夫斯基大道 88 号，图书馆前庭",
+      "highlight": "柱廊前的西里尔与美多德双人纪念像",
+      "notice": "在前庭拍摄，给读者留出进馆台阶。计划看展时可查图书馆自己的展览安排。",
+      "planningFaq": {
+        "question": "从哪里能把两尊人物一起看清？",
+        "answer": "在前庭退到能同时看到两尊人物及背后柱廊的位置。"
       }
     },
     "mapArea": "бул. Васил Левски 88"
@@ -610,6 +820,13 @@
       "faq": {
         "question": "How can I make this a short visit with children?",
         "answer": "Let them choose a theme first, then concentrate on that part of the collection."
+      },
+      "address": "1 Tsar Osvoboditel Boulevard",
+      "highlight": "Animal specimens and minerals across several floors",
+      "notice": "Choose the priority collection before starting, especially if arriving near the published last-admission time.",
+      "planningFaq": {
+        "question": "What if I arrive after the last entry?",
+        "answer": "Use the remaining time for the Russian Church exterior next door and move the museum visit to the next opening period."
       }
     },
     "bg": {
@@ -627,6 +844,13 @@
       "faq": {
         "question": "Как да направя кратко посещение с деца?",
         "answer": "Нека първо изберат тема и се съсредоточете върху съответната част от колекцията."
+      },
+      "address": "Бул. „Цар Освободител“ 1",
+      "highlight": "Животински образци и минерали на няколко етажа",
+      "notice": "Изберете основната колекция, особено ако пристигате близо до обявения последен вход.",
+      "planningFaq": {
+        "question": "Ако пристигна след последния вход?",
+        "answer": "Разгледайте отвън съседната Руска църква и оставете музея за следващия работен период."
       }
     },
     "zh": {
@@ -644,6 +868,13 @@
       "faq": {
         "question": "带孩子怎样安排短程参观？",
         "answer": "先让孩子从动物或矿物中选一个主题，把时间集中在对应展区。"
+      },
+      "address": "解放者沙皇大道 1 号",
+      "highlight": "分布在数层的动物标本和矿物馆藏",
+      "notice": "接近最后入场时间抵达时，进馆前先决定重点看哪组馆藏。",
+      "planningFaq": {
+        "question": "错过最后入场时间还能怎么安排？",
+        "answer": "先在隔壁看俄式教堂外观，改在自然史馆下一个开放时段来参观。"
       }
     },
     "mapArea": "бул. Цар Освободител 1"
@@ -669,6 +900,13 @@
       "faq": {
         "question": "Is this the cathedral with the large gold dome?",
         "answer": "This is the smaller St Nicholas Russian Church beside the natural-history museum; Alexander Nevsky is farther east."
+      },
+      "address": "3 Tsar Osvoboditel Boulevard",
+      "highlight": "Onion-shaped gilded domes over green roofs",
+      "notice": "Keep the entrance clear for worshippers. From the sidewalk you can see the domes without entering the worship area.",
+      "planningFaq": {
+        "question": "Which side gives a better view of the domes?",
+        "answer": "Move along the pavement until the domes are separated by a diagonal view, away from the front gate."
       }
     },
     "bg": {
@@ -686,6 +924,13 @@
       "faq": {
         "question": "Това ли е катедралата с големия златен купол?",
         "answer": "Това е малката Руска църква „Св. Николай“ до музея; „Св. Александър Невски“ е по̀ на изток."
+      },
+      "address": "Бул. „Цар Освободител“ 3",
+      "highlight": "Позлатените луковични куполи над зелените покриви",
+      "notice": "Оставете входа свободен за богомолците. Куполите се виждат добре и от тротоара.",
+      "planningFaq": {
+        "question": "Откъде се виждат по-добре куполите?",
+        "answer": "Преместете се по тротоара встрани от портата, докато куполите се отделят в диагонален изглед."
       }
     },
     "zh": {
@@ -703,6 +948,13 @@
       "faq": {
         "question": "这里是那座有大金顶的主教座堂吗？",
         "answer": "这里是自然史博物馆旁的圣尼古拉俄式教堂，亚历山大·涅夫斯基大教堂在更东边。"
+      },
+      "address": "解放者沙皇大道 3 号",
+      "highlight": "绿色屋面上方的镀金洋葱顶",
+      "notice": "给礼拜人士留出入口通道。只看穹顶可从人行道观赏，不必进入礼拜区。",
+      "planningFaq": {
+        "question": "从哪个角度看金顶的层次更清楚？",
+        "answer": "沿人行道往门口侧方移动，取能让几个金顶分开的斜角。"
       }
     },
     "mapArea": "бул. Цар Освободител 3"
@@ -728,6 +980,13 @@
       "faq": {
         "question": "Do I need a performance ticket for the fountain view?",
         "answer": "No. The garden and the exterior viewpoint can be visited independently of performances."
+      },
+      "address": "5 Dyakon Ignatiy Street",
+      "highlight": "Classical portico on the City Garden fountain axis",
+      "notice": "A walk through the garden and a theatre performance are separate visits. Before an evening performance, find the entrance shown on your ticket.",
+      "planningFaq": {
+        "question": "What can I do while waiting for the doors to open?",
+        "answer": "Cross into City Garden and view the façade from the fountain axis, then return to the theatre entrance."
       }
     },
     "bg": {
@@ -745,6 +1004,13 @@
       "faq": {
         "question": "Необходим ли е билет за гледката от фонтана?",
         "answer": "Не. Градината и външната гледка са достъпни отделно от представленията."
+      },
+      "address": "Ул. „Дякон Игнатий“ 5",
+      "highlight": "Класическият портик по оста на фонтана",
+      "notice": "Разходката в градината и спектакълът са отделни посещения. За вечерно представление намерете предварително входа на билета.",
+      "planningFaq": {
+        "question": "Къде да изчакам отварянето на вратите?",
+        "answer": "Минете в Градската градина, огледайте фасадата по оста на фонтана и се върнете към входа."
       }
     },
     "zh": {
@@ -762,6 +1028,13 @@
       "faq": {
         "question": "在喷泉前看剧院需要演出票吗？",
         "answer": "不用。花园和外观机位可独立游览。"
+      },
+      "address": "迪亚孔·伊格纳蒂街 5 号",
+      "highlight": "城市花园喷泉轴线尽头的古典柱廊",
+      "notice": "花园散步与入场看演出可分别安排。看晚场前，先在票面确认剧场入口。",
+      "planningFaq": {
+        "question": "候场有哪些顺路看点？",
+        "answer": "到城市花园喷泉轴线上看立面，等入场再步行回剧院门口。"
       }
     },
     "mapArea": "ул. Дякон Игнатий 5"
@@ -787,6 +1060,13 @@
       "faq": {
         "question": "Can I visit between two museum stops?",
         "answer": "Yes. Cross through the garden between the former palace and the archaeological museum and leave time for a bench break."
+      },
+      "address": "Dyakon Ignatiy Street, opposite the National Theatre",
+      "highlight": "Fountain, theatre axis and the paths by the benches",
+      "notice": "Use the garden paths when moving between the theatre and the gallery, and leave room for others on the narrow side paths.",
+      "planningFaq": {
+        "question": "Which end of the garden should I use for the archaeology museum?",
+        "answer": "Use the side toward Saborna Street. Keep the theatre behind you as you head out of the garden."
       }
     },
     "bg": {
@@ -804,6 +1084,13 @@
       "faq": {
         "question": "Мога ли да мина между две музейни посещения?",
         "answer": "Да. Пресечете градината между Двореца и Археологическия музей и оставете време за почивка."
+      },
+      "address": "Ул. „Дякон Игнатий“, срещу Народния театър",
+      "highlight": "Фонтанът, оста към театъра и алеите при пейките",
+      "notice": "Ползвайте алеите между театъра и галерията и оставете място за другите по тесните странични пътеки.",
+      "planningFaq": {
+        "question": "Към кой изход да тръгна за Археологическия музей?",
+        "answer": "Използвайте страната към ул. „Съборна“. Оставете театъра зад себе си, докато излизате."
       }
     },
     "zh": {
@@ -821,6 +1108,13 @@
       "faq": {
         "question": "能把花园安排在两家博物馆之间吗？",
         "answer": "可以。从旧王宫步行去考古博物馆时穿过花园，留一点时间坐下来休息。"
+      },
+      "address": "迪亚孔·伊格纳蒂街，国家剧院正对面",
+      "highlight": "喷泉、剧院中轴和长椅边的园径",
+      "notice": "往返剧院和美术馆时沿园径行走，在较窄的侧路给其他行人留出通行宽度。",
+      "planningFaq": {
+        "question": "出园去考古博物馆，该走哪一侧？",
+        "answer": "朝萨博尔纳街方向出园，离开时把国家剧院留在身后。"
       }
     },
     "mapArea": "ул. Дякон Игнатий, до Народния театър"
@@ -846,6 +1140,13 @@
       "faq": {
         "question": "Is one gallery ticket the same as admission to the Ethnographic Museum?",
         "answer": "They are distinct venues within the palace complex. Check the entrance and ticket for the institution you want."
+      },
+      "address": "1 Knyaz Alexander I Square",
+      "highlight": "Royal ceremonial façade and the National Gallery rooms",
+      "notice": "The palace complex has separate cultural venues. Read the door sign for the exact collection on your itinerary.",
+      "planningFaq": {
+        "question": "How do I plan a visit to both National Gallery locations?",
+        "answer": "Treat the Palace and Kvadrat 500 as two separate stops and allow time to walk between the addresses."
       }
     },
     "bg": {
@@ -863,6 +1164,13 @@
       "faq": {
         "question": "Важи ли билетът на галерията за Етнографския музей?",
         "answer": "Това са отделни обекти в дворцовия комплекс. Проверете входа и билета за избрания музей."
+      },
+      "address": "Пл. „Княз Александър I“ 1",
+      "highlight": "Представителната дворцова фасада и залите на Националната галерия",
+      "notice": "В комплекса има отделни културни обекти. Проверете табелата на входа за избраната колекция.",
+      "planningFaq": {
+        "question": "Как да посетя и двата обекта на Националната галерия?",
+        "answer": "Планирайте Двореца и „Квадрат 500“ като две отделни спирки с време за придвижване."
       }
     },
     "zh": {
@@ -880,6 +1188,13 @@
       "faq": {
         "question": "美术馆票与民族志博物馆票通用吗？",
         "answer": "它们是王宫建筑群内的独立场馆，请按想看的馆核对入口和门票。"
+      },
+      "address": "亚历山大一世亲王广场 1 号",
+      "highlight": "旧王宫仪式立面与国家美术馆展厅",
+      "notice": "王宫建筑群内有不同场馆，请按当日要看的展览认准入口标识。",
+      "planningFaq": {
+        "question": "想逛国家美术馆的两处分馆，怎样安排？",
+        "answer": "把旧王宫馆和 500 广场馆作为两个独立地点，给馆间步行和各自参观留时间。"
       }
     },
     "mapArea": "пл. Княз Александър I 1"
@@ -905,6 +1220,13 @@
       "faq": {
         "question": "Which nearby site shows archaeology in its original setting?",
         "answer": "The Saint George courtyard preserves standing brickwork and excavated walls in place."
+      },
+      "address": "2 Saborna Street",
+      "highlight": "The former mosque’s domed hall and archaeological collections",
+      "notice": "Take one slow circuit of the permanent displays before moving on. Leave the passages between cases clear.",
+      "planningFaq": {
+        "question": "Is it worth looking at the building if I have little time for exhibits?",
+        "answer": "Yes. Step back on Saborna Street for the domed exterior before choosing one area of the main hall."
       }
     },
     "bg": {
@@ -922,6 +1244,13 @@
       "faq": {
         "question": "Къде наблизо има археология на самото място?",
         "answer": "В двора на „Свети Георги“ се виждат запазена тухлена сграда и разкрити зидове."
+      },
+      "address": "Ул. „Съборна“ 2",
+      "highlight": "Куполната зала на бившата джамия и археологическите колекции",
+      "notice": "Направете спокойна обиколка на постоянната експозиция и оставете проходите между витрините свободни.",
+      "planningFaq": {
+        "question": "Струва ли си да огледам сградата при кратко посещение?",
+        "answer": "Да. Отстъпете на ул. „Съборна“ за куполите, после изберете една част от главната зала."
       }
     },
     "zh": {
@@ -939,6 +1268,13 @@
       "faq": {
         "question": "附近哪里能看原址保存的考古遗迹？",
         "answer": "圣乔治庭院可同时看到原址砖砌建筑和发掘出的墙基。"
+      },
+      "address": "萨博尔纳街 2 号",
+      "highlight": "昔日清真寺的穹顶大厅与考古馆藏",
+      "notice": "先沿常设展走一圈，留意展柜之间的通行空间，再挑重点停下来细看。",
+      "planningFaq": {
+        "question": "时间不多，还值得专门看建筑吗？",
+        "answer": "值得。先在萨博尔纳街看穹顶外观，再进馆选大厅的一组展陈来细看。"
       }
     },
     "mapArea": "ул. Съборна 2"
@@ -964,6 +1300,13 @@
       "faq": {
         "question": "Why is the church hard to spot from the boulevard?",
         "answer": "It stands inside a courtyard. Follow the rotunda signs through the public passage."
+      },
+      "address": "2 Knyaz Dondukov Boulevard, Presidency courtyard",
+      "highlight": "A round brick church above the Roman excavation",
+      "notice": "Follow the public courtyard passage and leave the church doorway clear during services.",
+      "planningFaq": {
+        "question": "Which level shows the ruins best?",
+        "answer": "Start at the edge of the courtyard and look down across the excavated walls before approaching the rotunda."
       }
     },
     "bg": {
@@ -981,6 +1324,13 @@
       "faq": {
         "question": "Защо храмът трудно се вижда от булеварда?",
         "answer": "Той е във вътрешен двор. Следвайте табелите за ротондата през обществения проход."
+      },
+      "address": "Бул. „Княз Дондуков“ 2, дворът на Президентството",
+      "highlight": "Кръглата тухлена църква над римските разкопки",
+      "notice": "Ползвайте обществения проход и оставете входа на храма свободен по време на служба.",
+      "planningFaq": {
+        "question": "Откъде се виждат най-добре разкопките?",
+        "answer": "Започнете от края на двора и погледнете към зидовете, преди да приближите ротондата."
       }
     },
     "zh": {
@@ -998,6 +1348,13 @@
       "faq": {
         "question": "为什么从大道上很难看到教堂？",
         "answer": "它位于内庭，请循公共通道的圆形教堂指示牌进入。"
+      },
+      "address": "顿杜科夫亲王大道 2 号，总统府内庭",
+      "highlight": "罗马发掘区中的圆形砖砌教堂",
+      "notice": "沿公共通道入庭，礼拜期间给教堂入口留出空间。",
+      "planningFaq": {
+        "question": "站在哪里最容易看全遗迹？",
+        "answer": "先在庭院边俯看出土墙基，再沿可通行的路线靠近圆堂。"
       }
     },
     "mapArea": "бул. Княз Александър Дондуков 2, вътрешен двор на Президентството"
@@ -1023,6 +1380,13 @@
       "faq": {
         "question": "Where is a simple meeting point before walking down Vitosha Boulevard?",
         "answer": "Meet at the square’s pedestrian edge, away from the church doors and the station steps."
+      },
+      "address": "20 Saint Nedelya Square",
+      "highlight": "The large dome at the head of pedestrian Vitosha Boulevard",
+      "notice": "Use the open square for the exterior. During worship, keep the entrance steps and the centre aisle free.",
+      "planningFaq": {
+        "question": "Which way is Vitosha Boulevard from the cathedral?",
+        "answer": "Head south from the square toward the pedestrian shopping street. The Largo lies in the other direction."
       }
     },
     "bg": {
@@ -1040,6 +1404,13 @@
       "faq": {
         "question": "Къде да се срещнем преди разходка по „Витоша“?",
         "answer": "Изберете пешеходния край на площада, далеч от вратите на храма и стъпалата на метрото."
+      },
+      "address": "Пл. „Света Неделя“ 20",
+      "highlight": "Големият купол при началото на пешеходна „Витоша“",
+      "notice": "Разгледайте фасадата от площада. При служба оставете стъпалата и централния проход свободни.",
+      "planningFaq": {
+        "question": "Накъде е бул. „Витоша“ от катедралата?",
+        "answer": "Продължете на юг към пешеходната улица. Ларгото е в обратната посока."
       }
     },
     "zh": {
@@ -1057,6 +1428,13 @@
       "faq": {
         "question": "去逛维托沙大道前在哪里集合方便？",
         "answer": "约在广场的人行区边缘，避开教堂门口和地铁台阶。"
+      },
+      "address": "圣内德利娅广场 20 号",
+      "highlight": "维托沙步行街北端的大穹顶",
+      "notice": "从开放广场看外观，遇到礼拜时给门口台阶和堂内主通道留出空间。",
+      "planningFaq": {
+        "question": "从教堂走去维托沙大道，往哪边走？",
+        "answer": "从广场向南走到步行购物街；拉尔戈位于相反方向。"
       }
     },
     "mapArea": "пл. Света Неделя 20"
@@ -1082,6 +1460,13 @@
       "faq": {
         "question": "Can I go inside while prayers are taking place?",
         "answer": "Plan the exterior stop first. Ask at the entrance about visitor access outside prayer."
+      },
+      "address": "18 Maria Luiza Boulevard",
+      "highlight": "Ottoman dome, low portico and tall minaret",
+      "notice": "Keep worship access clear and follow instructions at the entrance for clothing and interior access.",
+      "planningFaq": {
+        "question": "Can I see the exterior on a market-and-baths walk?",
+        "answer": "Yes. Stop on Banski Square after crossing from the market, then continue to the former baths."
       }
     },
     "bg": {
@@ -1099,6 +1484,13 @@
       "faq": {
         "question": "Може ли да вляза по време на молитва?",
         "answer": "Започнете с екстериора и попитайте при входа за посещение извън молитва."
+      },
+      "address": "Бул. „Княгиня Мария Луиза“ 18",
+      "highlight": "Османският купол, ниският портик и минарето",
+      "notice": "Оставете входа свободен и следвайте указанията за облекло и достъп.",
+      "planningFaq": {
+        "question": "Вписва ли се екстериорът в разходка между Халите и банята?",
+        "answer": "Да. След като пресечете от Халите, спрете на площад „Бански“ и продължете към старата баня."
       }
     },
     "zh": {
@@ -1116,6 +1508,13 @@
       "faq": {
         "question": "礼拜期间可以入内参观吗？",
         "answer": "先看外观，再在入口询问礼拜以外的访客开放安排。"
+      },
+      "address": "玛丽亚·路易莎公主大道 18 号",
+      "highlight": "奥斯曼穹顶、低门廊与高宣礼塔",
+      "notice": "保持礼拜入口畅通。计划进堂时，先按门口说明准备衣着并确认访客入口。",
+      "planningFaq": {
+        "question": "从市场去旧浴场，能顺路看清真寺吗？",
+        "answer": "可以。从市场一侧按标线过街，到班斯基广场看外观，再步行前往旧浴场。"
       }
     },
     "mapArea": "бул. Княгиня Мария Луиза 18"
@@ -1141,6 +1540,13 @@
       "faq": {
         "question": "Is the market hall entrance also the entrance to the synagogue?",
         "answer": "No. Use the synagogue gate on Ekzarh Yosif Street and check the venue’s visitor arrangements separately."
+      },
+      "address": "16 Ekzarh Yosif Street, synagogue gate",
+      "highlight": "Central dome and the distinctive patterned masonry",
+      "notice": "Use the synagogue’s own visitor gate and follow the entrance staff’s instructions.",
+      "planningFaq": {
+        "question": "Can I visit on a Bulgarian or Jewish holiday?",
+        "answer": "The synagogue closes to visitors on those holidays. Use the published schedule to choose another day."
       }
     },
     "bg": {
@@ -1158,6 +1564,13 @@
       "faq": {
         "question": "Входът на Халите вход ли е и за синагогата?",
         "answer": "Не. Използвайте портата на ул. „Екзарх Йосиф“ и проверете условията за посещение отделно."
+      },
+      "address": "Ул. „Екзарх Йосиф“ 16, вход на синагогата",
+      "highlight": "Централният купол и декоративната зидария",
+      "notice": "Ползвайте самостоятелния вход на синагогата и следвайте указанията на служителите.",
+      "planningFaq": {
+        "question": "Мога ли да посетя на български или еврейски празник?",
+        "answer": "На тези празници няма посещения. Изберете друг ден според обявения график."
       }
     },
     "zh": {
@@ -1175,6 +1588,13 @@
       "faq": {
         "question": "中央市场和犹太会堂共用入口吗？",
         "answer": "会堂从约瑟夫总主教街进入，参观安排与市场分开。"
+      },
+      "address": "约瑟夫总主教街 16 号，会堂入口",
+      "highlight": "中央穹顶和图案化的砌体装饰",
+      "notice": "会堂有独立访客入口，到门口后按现场人员指引办理入内手续。",
+      "planningFaq": {
+        "question": "保加利亚法定节假日或犹太节日能参观吗？",
+        "answer": "这些节日暂停接待访客，安排在会堂公布的其他开放日。"
       }
     },
     "mapArea": "ул. Екзарх Йосиф 16"
@@ -1200,6 +1620,13 @@
       "faq": {
         "question": "Is the historic hall still used for shopping?",
         "answer": "Yes. The restored hall combines food retail with cultural activities."
+      },
+      "address": "25 Maria Luiza Boulevard",
+      "highlight": "The historic clock frontage and the restored covered hall",
+      "notice": "This is a working food market. Keep the aisle and queueing area clear when stopping for a picture.",
+      "planningFaq": {
+        "question": "How can I see the building on a short visit?",
+        "answer": "Look at the clock and arched doors from across the boulevard, then walk the central hall once before leaving."
       }
     },
     "bg": {
@@ -1217,6 +1644,13 @@
       "faq": {
         "question": "Използват ли се Халите още за пазаруване?",
         "answer": "Да. Възстановените Хали съчетават търговия с храни и културни дейности."
+      },
+      "address": "Бул. „Княгиня Мария Луиза“ 25",
+      "highlight": "Историческият часовник и възстановената покрита зала",
+      "notice": "Халите са действащ пазар. Не застъпвайте проходите и опашките за снимка.",
+      "planningFaq": {
+        "question": "Какво да видя при кратко посещение?",
+        "answer": "Огледайте часовника и сводестите врати отсреща, после минете веднъж през главната зала."
       }
     },
     "zh": {
@@ -1234,6 +1668,13 @@
       "faq": {
         "question": "历史市场现在还能购物吗？",
         "answer": "可以。修复后的大厅继续经营食品零售，也举办文化活动。"
+      },
+      "address": "玛丽亚·路易莎公主大道 25 号",
+      "highlight": "城市场钟与修复后的拱顶大厅",
+      "notice": "这里仍是营业的食品市场，停步拍照时给购物通道和排队区让道。",
+      "planningFaq": {
+        "question": "只停一小会儿，怎么看清市场建筑？",
+        "answer": "先在大道对面看钟面与拱门，再进主厅沿长轴走一遍即可。"
       }
     },
     "mapArea": "бул. Княгиня Мария Луиза 25"
@@ -1259,6 +1700,13 @@
       "faq": {
         "question": "Can I bathe in the old bathhouse?",
         "answer": "The building houses Sofia’s Regional History Museum. Plan it as a museum visit."
+      },
+      "address": "1 Banski Square, Regional History Museum entrance",
+      "highlight": "Glazed tile bands and the former bath’s domed exterior",
+      "notice": "Give the museum and the public square separate time. The first is an indoor exhibit visit; the square is the exterior viewpoint.",
+      "planningFaq": {
+        "question": "What can I see before the museum opens?",
+        "answer": "Walk around the open side of Banski Square to see the tile bands and corner dome, then return for the exhibitions."
       }
     },
     "bg": {
@@ -1276,6 +1724,13 @@
       "faq": {
         "question": "Може ли да се къпя в старата баня?",
         "answer": "В сградата се помещава Регионалният исторически музей – София. Планирайте музейно посещение."
+      },
+      "address": "Пл. „Бански“ 1, вход на Регионалния исторически музей",
+      "highlight": "Глазираните пояси и куполът на бившата баня",
+      "notice": "Отделете време за музея и площада. Залите са самостоятелно посещение, а площадът е за поглед към фасадата.",
+      "planningFaq": {
+        "question": "Какво да видя преди отварянето на музея?",
+        "answer": "Огледайте керамиката и ъгловия купол от откритата страна на площад „Бански“, после се върнете за експозицията."
       }
     },
     "zh": {
@@ -1293,6 +1748,13 @@
       "faq": {
         "question": "旧浴场还能泡澡吗？",
         "answer": "现址为索菲亚地区历史博物馆，按博物馆参观安排前往。"
+      },
+      "address": "班斯基广场 1 号，地区历史博物馆入口",
+      "highlight": "釉面陶瓷色带和旧浴场圆顶",
+      "notice": "先安排广场看外观，再按展馆开放时间安排室内展览，两段游览容易衔接。",
+      "planningFaq": {
+        "question": "比博物馆开门时间早到，有什么可看？",
+        "answer": "从班斯基广场开阔一侧看陶饰与角落穹顶，再按开放时间返回入馆。"
       }
     },
     "mapArea": "пл. Бански 1"
@@ -1318,6 +1780,13 @@
       "faq": {
         "question": "Are the square and the Roman remains on the same level?",
         "answer": "The square is at street level. Use the signed underpass or archaeological entrances for the lower level."
+      },
+      "address": "Independence Square and the signed lower Serdica passage",
+      "highlight": "Civic façades above the excavated streets of Serdica",
+      "notice": "Use signed stairs and passages for the lower level and keep to the marked path alongside the remains.",
+      "planningFaq": {
+        "question": "What should I search for if I want the lower remains?",
+        "answer": "Use the Ancient Serdica signs at Independence Square, then follow the public passage down rather than staying on the surface plaza."
       }
     },
     "bg": {
@@ -1335,6 +1804,13 @@
       "faq": {
         "question": "На едно ниво ли са площадът и римските останки?",
         "answer": "Площадът е на улицата. Към долното ниво се слиза през обозначен проход или археологически вход."
+      },
+      "address": "Пл. „Независимост“ и обозначеният проход към антична Сердика",
+      "highlight": "Представителните фасади над разкритите улици на Сердика",
+      "notice": "Използвайте обозначените стълби и проходи и стойте по маркираната алея край останките.",
+      "planningFaq": {
+        "question": "Как да намеря долните останки?",
+        "answer": "На пл. „Независимост“ следвайте табелите за антична Сердика и слезте по обществения проход."
       }
     },
     "zh": {
@@ -1352,6 +1828,13 @@
       "faq": {
         "question": "广场和罗马遗迹在同一层吗？",
         "answer": "广场位于地面。经标识指引的地下通道或考古区入口下行即可。"
+      },
+      "address": "独立广场及通往古塞尔迪卡的标识入口",
+      "highlight": "市政建筑立面之下的塞尔迪卡古街遗迹",
+      "notice": "走有标识的楼梯和通道到下层，沿遗迹区划定的步道参观。",
+      "planningFaq": {
+        "question": "怎样直接到下层遗址？",
+        "answer": "到独立广场后按古塞尔迪卡标牌下行，经开放的行人通道进入遗址层。"
       }
     },
     "mapArea": "пл. Независимост"
@@ -1377,6 +1860,13 @@
       "faq": {
         "question": "Can I combine this bridge with the market on foot?",
         "answer": "Yes. Follow Maria Luiza Boulevard south on the pavements and use marked crossings."
+      },
+      "address": "Vladayska River, Maria Luiza and Slivnitsa boulevards",
+      "highlight": "Four metal lions on tall pedestals",
+      "notice": "Cross at the signals and stay on the pavement. Use the wider public space by the station to see the statues.",
+      "planningFaq": {
+        "question": "What if I only want a quick photo from the metro?",
+        "answer": "Exit for the bridge and frame one pedestal from the wider pavement; continue over the bridge only if you want more angles."
       }
     },
     "bg": {
@@ -1394,6 +1884,13 @@
       "faq": {
         "question": "Мога ли да съчетая моста и Халите пеша?",
         "answer": "Да. Вървете на юг по тротоарите на бул. „Мария Луиза“ и пресичайте на обозначените места."
+      },
+      "address": "Владайска река при бул. „Мария Луиза“ и бул. „Сливница“",
+      "highlight": "Четири метални лъва върху високи постаменти",
+      "notice": "Пресичайте на светофар и останете на тротоара. Ползвайте широкото пространство при метрото за изглед към статуите.",
+      "planningFaq": {
+        "question": "Ако искам само бърза снимка от метрото?",
+        "answer": "Излезте към моста и снимайте един постамент от широкия тротоар. Пресечете моста за допълнителни гледни точки."
       }
     },
     "zh": {
@@ -1411,6 +1908,13 @@
       "faq": {
         "question": "狮桥和中央市场能安排成一条步行线吗？",
         "answer": "能。沿大道两侧人行道向南，按标线过街。"
+      },
+      "address": "弗拉代斯卡河，玛丽亚·路易莎大道与斯利夫尼察大道交会处",
+      "highlight": "高石座上的四尊金属狮像",
+      "notice": "过街走信号灯控制的横道。可在人行区较宽的地铁出口附近观察狮像。",
+      "planningFaq": {
+        "question": "从地铁站出来只想快拍一张，怎么走？",
+        "answer": "往狮桥方向出站，从宽人行道拍一尊狮像，想换角度再走到桥的另一侧。"
       }
     },
     "mapArea": "Владайска река, бул. Сливница и бул. Княгиня Мария Луиза"
@@ -1436,6 +1940,13 @@
       "faq": {
         "question": "What can I see if a service is under way?",
         "answer": "Use the garden for the exterior details and leave the church entrance clear."
+      },
+      "address": "25 Graf Ignatiev Street",
+      "highlight": "The old dome alongside the later Orthodox entrance and bell tower",
+      "notice": "Watch for trams on Graf Ignatiev and leave the worship entrance free. See the exterior first when services are under way.",
+      "planningFaq": {
+        "question": "Where can I see both dome and tower?",
+        "answer": "Move onto a garden path away from the entrance. Find a line between the trees that frames both."
       }
     },
     "bg": {
@@ -1453,6 +1964,13 @@
       "faq": {
         "question": "Какво мога да видя по време на служба?",
         "answer": "Огледайте външните детайли от градината и оставете входа свободен."
+      },
+      "address": "Ул. „Граф Игнатиев“ 25",
+      "highlight": "Старият купол, по-късният православен вход и камбанарията",
+      "notice": "Внимавайте за трамваите и пазете входа на храма свободен. При служба започнете с фасадата.",
+      "planningFaq": {
+        "question": "Откъде се виждат и куполът, и камбанарията?",
+        "answer": "Отдалечете се от входа по градинска алея и намерете отвор между дърветата."
       }
     },
     "zh": {
@@ -1470,6 +1988,13 @@
       "faq": {
         "question": "遇到礼拜时还可以看什么？",
         "answer": "从花园欣赏外观和改建细节，保持教堂入口畅通。"
+      },
+      "address": "格拉夫·伊格纳季耶夫街 25 号",
+      "highlight": "早期穹顶与后加的东正教入口、钟楼",
+      "notice": "在格拉夫·伊格纳季耶夫街留意电车，进入花园后别堵住礼拜门口。遇到礼拜可先看外观。",
+      "planningFaq": {
+        "question": "哪里能把穹顶和钟楼一起看清？",
+        "answer": "从正门往花园小径退，找两棵树之间视野开阔的位置。"
       }
     },
     "mapArea": "ул. Граф Игнатиев 25"
@@ -1495,6 +2020,13 @@
       "faq": {
         "question": "Can I stand by the rails for a photo?",
         "answer": "Use the pedestrian area around the sculpture and keep clear of the active tram tracks."
+      },
+      "address": "Petko R. Slaveykov Square",
+      "highlight": "The seated writers and a working tram street",
+      "notice": "Follow the marked pedestrian spaces beside Graf Ignatiev and stand off the tracks for photos.",
+      "planningFaq": {
+        "question": "Can I sit down close to the sculpture?",
+        "answer": "Use open pedestrian seating nearby. Leave the sculpture and passages accessible to others."
       }
     },
     "bg": {
@@ -1512,6 +2044,13 @@
       "faq": {
         "question": "Да застана ли до релсите за снимка?",
         "answer": "Останете в пешеходната зона около скулптурата, далеч от действащите релси."
+      },
+      "address": "Пл. „Петко Р. Славейков“",
+      "highlight": "Седналите писатели и действащата трамвайна улица",
+      "notice": "Следвайте пешеходните пространства по „Граф Игнатиев“ и снимайте извън релсите.",
+      "planningFaq": {
+        "question": "Мога ли да седна близо до скулптурата?",
+        "answer": "Ползвайте свободните пейки наблизо и пазете достъпа до скулптурата и проходите."
       }
     },
     "zh": {
@@ -1529,6 +2068,13 @@
       "faq": {
         "question": "可以站在电车轨道边拍照吗？",
         "answer": "建议在雕像周围的人行区拍摄，避开仍在运行的电车轨道。"
+      },
+      "address": "佩特科·斯拉韦伊科夫广场",
+      "highlight": "作家坐像与仍在运行的电车街",
+      "notice": "沿标识步行，合影时远离轨道，并留出沿街通行空间。",
+      "planningFaq": {
+        "question": "附近可以坐下休息吗？",
+        "answer": "可以找广场周围可用的公共座位，给看雕塑的人留出空间。"
       }
     },
     "mapArea": "пл. Петко Р. Славейков"
@@ -1554,6 +2100,13 @@
       "faq": {
         "question": "Does the plaza visit need a ticket?",
         "answer": "The public exterior walk is separate from performances and other ticketed events."
+      },
+      "address": "1 Bulgaria Square",
+      "highlight": "The polygonal palace and the pedestrian fountain axis",
+      "notice": "Check your hall and entrance before a performance. The plaza covers a large area and has several approaches.",
+      "planningFaq": {
+        "question": "Where should our group meet before an event?",
+        "answer": "Pick the ticketed door or a clearly named point on the fountain axis, rather than simply saying “at the palace.”"
       }
     },
     "bg": {
@@ -1571,6 +2124,13 @@
       "faq": {
         "question": "Нужен ли е билет за площада?",
         "answer": "Обществената разходка отвън е отделна от представленията и платените събития."
+      },
+      "address": "Пл. „България“ 1",
+      "highlight": "Многоъгълният дворец и пешеходната ос на фонтаните",
+      "notice": "Проверете залата и входа преди спектакъл. Големият площад има няколко подхода.",
+      "planningFaq": {
+        "question": "Къде да се срещнем преди събитие?",
+        "answer": "Уговорете входа от билета или конкретна точка по оста на фонтаните."
       }
     },
     "zh": {
@@ -1588,6 +2148,13 @@
       "faq": {
         "question": "游览广场需要购买门票吗？",
         "answer": "室外公共广场和演出场馆分开，广场步行可单独安排。"
+      },
+      "address": "保加利亚广场 1 号",
+      "highlight": "多边形文化宫与喷泉步行轴线",
+      "notice": "广场范围较大、入口不止一处。看演出前对照票面查厅号和门号。",
+      "planningFaq": {
+        "question": "同行者看演出前约在哪里见？",
+        "answer": "约定票面标注的入口或喷泉轴线上容易辨认的一处位置。"
       }
     },
     "mapArea": "пл. България 1"
@@ -1613,6 +2180,13 @@
       "faq": {
         "question": "Can I see the giant crystals in a short visit?",
         "answer": "Yes. Make them the focus and add one mineral display before leaving."
+      },
+      "address": "4 Cherni Vrah Boulevard",
+      "highlight": "Giant crystals in a former Arsenal hall",
+      "notice": "Let the largest specimens set the pace and give others space at smaller display cases. Check the indoor photography rules.",
+      "planningFaq": {
+        "question": "What makes this different from the natural history museum?",
+        "answer": "This visit puts minerals, crystals and geological materials at the centre. Start with the giant crystal hall."
       }
     },
     "bg": {
@@ -1630,6 +2204,13 @@
       "faq": {
         "question": "Виждат ли се гигантските кристали при кратко посещение?",
         "answer": "Да. Започнете с тях и добавете една минерална витрина."
+      },
+      "address": "Бул. „Черни връх“ 4",
+      "highlight": "Гигантските кристали в бивша зала на арсенала",
+      "notice": "Започнете с най-големите образци и оставете място пред малките витрини. Вижте правилата за снимане.",
+      "planningFaq": {
+        "question": "По какво се различава от Природонаучния музей?",
+        "answer": "Тук акцентът е върху минерали, кристали и геоложки материали. Започнете със залата с гигантските кристали."
       }
     },
     "zh": {
@@ -1647,6 +2228,13 @@
       "faq": {
         "question": "只安排短时间，能看巨型晶体吗？",
         "answer": "可以。先集中看巨型晶体，再挑一组矿物展柜比较。"
+      },
+      "address": "黑峰大道 4 号",
+      "highlight": "原兵工厂大厅里的巨型晶体",
+      "notice": "先看巨型展品，给小展柜前的访客留出观察空间。拍摄前查看馆内摄影规则。",
+      "planningFaq": {
+        "question": "这里和自然史博物馆有什么区别？",
+        "answer": "这里以矿物、晶体和地质材料为重点，巨型晶体大厅适合作为第一站。"
       }
     },
     "mapArea": "бул. Черни връх 4"
@@ -1672,6 +2260,13 @@
       "faq": {
         "question": "Can I visit just the outdoor display?",
         "answer": "Check the museum’s separate access and ticket terms for the outdoor and indoor displays before entering."
+      },
+      "address": "92 Cherkovna Street, visitor gate",
+      "highlight": "An open-air display paired with chronological indoor galleries",
+      "notice": "Use the visitor lanes between the large vehicles and aircraft. Plan extra walking time if combining the outdoor and indoor collections.",
+      "planningFaq": {
+        "question": "What if the weather changes during my visit?",
+        "answer": "Start with the outdoor collection in dry weather and use the indoor galleries when rain begins, subject to your ticket."
       }
     },
     "bg": {
@@ -1689,6 +2284,13 @@
       "faq": {
         "question": "Мога ли да разгледам само външната експозиция?",
         "answer": "Проверете отделните условия за достъп и билет за двора и залите."
+      },
+      "address": "Ул. „Черковна“ 92, вход за посетители",
+      "highlight": "Външна експозиция и хронологично подредени зали",
+      "notice": "Ползвайте алеите между големите машини и самолетите. Предвидете допълнително време за двор и зали.",
+      "planningFaq": {
+        "question": "Ако времето се промени по време на посещението?",
+        "answer": "В сухо време започнете навън и при дъжд преминете към залите според билета."
       }
     },
     "zh": {
@@ -1706,6 +2308,13 @@
       "faq": {
         "question": "可以只参观室外展区吗？",
         "answer": "入馆前查看室内与室外展区各自的入场和票务安排。"
+      },
+      "address": "切尔科夫纳街 92 号，访客门",
+      "highlight": "大型室外陈列与按年代布置的室内展厅",
+      "notice": "在飞机与车辆之间沿访客通道走，室内、室外都参观的话要多留步行时间。",
+      "planningFaq": {
+        "question": "参观途中下雨怎么办？",
+        "answer": "天气干燥时先逛室外院区，下雨后按票种移到室内展厅。"
       }
     },
     "mapArea": "ул. Черковна 92"
@@ -1731,6 +2340,13 @@
       "faq": {
         "question": "Which entrance should I put into navigation?",
         "answer": "Use the main entrance on Chavdar Mutafov Street and check the zoo map if arriving at another gate."
+      },
+      "address": "1 Chavdar Mutafov Street, main entrance",
+      "highlight": "A choice of visitor loops rather than a single fixed circuit",
+      "notice": "Stay on marked paths, keep food away from enclosures and allow time for breaks and the return walk.",
+      "planningFaq": {
+        "question": "How much of the zoo should I plan with young children?",
+        "answer": "Choose one main loop at the entrance map and add a second area only if the group still has time and energy."
       }
     },
     "bg": {
@@ -1748,6 +2364,13 @@
       "faq": {
         "question": "Кой вход да въведа в навигацията?",
         "answer": "Използвайте главния вход на ул. „Чавдар Мутафов“ и вижте картата на зоопарка при друг подход."
+      },
+      "address": "Ул. „Чавдар Мутафов“ 1, главен вход",
+      "highlight": "Няколко посетителски кръга вместо един задължителен маршрут",
+      "notice": "Стойте по обозначените алеи, не подавайте храна към загражденията и оставете време за почивки.",
+      "planningFaq": {
+        "question": "Колко да планирам с малки деца?",
+        "answer": "Изберете един основен кръг по картата при входа и добавете втора зона, ако имате време и сили."
       }
     },
     "zh": {
@@ -1765,6 +2388,13 @@
       "faq": {
         "question": "导航应该选哪个入口？",
         "answer": "可选查夫达尔·穆塔福夫街的主入口；经其他入口到达时先查动物园导览地图。"
+      },
+      "address": "查夫达尔·穆塔福夫街 1 号，主入口",
+      "highlight": "多个可选的园区环线",
+      "notice": "沿标记步道走，不向围栏内投喂。给同行者留休息和走回大门的时间。",
+      "planningFaq": {
+        "question": "带幼童逛多大范围合适？",
+        "answer": "在入口地图上选一条主环线，逛完再看体力和时间决定是否追加区域。"
       }
     },
     "mapArea": "ул. Чавдар Мутафов 1, главен вход"
@@ -1790,6 +2420,13 @@
       "faq": {
         "question": "How do I avoid leaving through a different neighbourhood?",
         "answer": "Save the entry point in Maps and use a simple out-and-back route."
+      },
+      "address": "Vitosha Boulevard side entrance",
+      "highlight": "Broad lawns, tree-lined paths and multiple exits",
+      "notice": "Keep the entrance saved in your map. For a short walk, stay on the wider avenues instead of taking smaller connecting paths.",
+      "planningFaq": {
+        "question": "Can I use the palace as a separate stop?",
+        "answer": "Yes. Treat the National Palace of Culture as a distinct starting or finishing point and check the walking route between it and your park entrance."
       }
     },
     "bg": {
@@ -1807,6 +2444,13 @@
       "faq": {
         "question": "Как да избегна излизане в друг квартал?",
         "answer": "Отбележете входа на картата и направете лесен маршрут с връщане по същата алея."
+      },
+      "address": "Вход откъм бул. „Витоша“",
+      "highlight": "Широки поляни, сенчести алеи и няколко изхода",
+      "notice": "Запазете входа на картата. За кратка разходка останете по широките алеи.",
+      "planningFaq": {
+        "question": "Мога ли да съчетая разходката с НДК?",
+        "answer": "Да. Използвайте НДК като отделна начална или крайна точка и проверете пътя до избрания вход."
       }
     },
     "zh": {
@@ -1824,6 +2468,13 @@
       "faq": {
         "question": "怎样避免从另一个街区的出口走出去？",
         "answer": "先在地图保存入园点，按同一条主径往返。"
+      },
+      "address": "维托沙大道一侧入口",
+      "highlight": "开阔草地、林荫步道和多处出入口",
+      "notice": "把进园位置保存在地图中。短程游览优先走宽阔主径，便于原路返回。",
+      "planningFaq": {
+        "question": "国家文化宫可以安排在同一天吗？",
+        "answer": "可以。把国家文化宫作为独立起点或终点，先核对它与选定公园入口之间的步行线。"
       }
     },
     "mapArea": "вход откъм бул. Витоша"
@@ -1845,10 +2496,17 @@
         "Arrive at the gate with time to find the ticket area and follow staff instructions for the interior slot.",
         "Walk the open grounds after the interior visit and look back at the building joints before leaving."
       ],
-      "photoTip": "Use an oblique view from the grounds to show the adjoining building volumes. Follow on-site rules for the fresco interior.",
+      "photoTip": "For an exterior view, stand at the public street approach where permitted. Inside the museum grounds, put the camera away and use the published site photograph as a reference.",
       "faq": {
         "question": "Do organised groups need to arrange the visit first?",
         "answer": "Yes. Groups need a confirmed slot; individuals and parties of up to five can also ask on site about availability."
+      },
+      "address": "3 Boyansko Ezero Street, Boyana",
+      "highlight": "Medieval frescoes and the seams between building phases",
+      "notice": "Plan around the timed slot. Photography is prohibited at the church site, and time in the medieval rooms is limited to ten minutes.",
+      "planningFaq": {
+        "question": "Should I visit the church or national museum first?",
+        "answer": "Put your timed church visit first in the plan. The National History Museum has its own entrance and can be arranged separately."
       }
     },
     "bg": {
@@ -1862,10 +2520,17 @@
         "Пристигнете с време за касата и следвайте указанията на служителите за посещението вътре.",
         "След посещението обиколете достъпния двор и огледайте сглобките между строителните части."
       ],
-      "photoTip": "Снимайте под ъгъл от двора за изглед към допрените обеми. За стенописите спазвайте правилата на място.",
+      "photoTip": "Огледайте екстериора от обществения подход, където е позволено. На територията на музея приберете фотоапарата и използвайте публикуваната снимка за ориентир.",
       "faq": {
         "question": "Нужна ли е предварителна уговорка за организирана група?",
         "answer": "Да. Групите се нуждаят от потвърден час; отделни посетители и групи до петима могат да попитат на място."
+      },
+      "address": "Ул. „Боянско езеро“ 3, Бояна",
+      "highlight": "Средновековните стенописи и връзките между строителните етапи",
+      "notice": "Съобразете посещението с часа за вход. Снимането на обекта е забранено, а престоят в средновековните части е до десет минути.",
+      "planningFaq": {
+        "question": "Църквата или Националния исторически музей да посетя първо?",
+        "answer": "Планирайте първо часа за църквата. Националният исторически музей има отделен вход и се посещава самостоятелно."
       }
     },
     "zh": {
@@ -1879,10 +2544,17 @@
         "提前到门口找售票处，按工作人员指引分时进入内堂。",
         "出内堂后在开放庭院走一段，回看各期建筑相接的位置。"
       ],
-      "photoTip": "在庭院斜拍相连的建筑体量，壁画内堂遵循现场摄影规则。",
+      "photoTip": "在临街公共通道观察外部轮廓。进入馆区后收起相机，可用页面的实景照辨认不同建造阶段。",
       "faq": {
         "question": "组织团体需要提前预约吗？",
         "answer": "需要已确认的参观时段；散客和不超过五人的小组也可以现场询问余位。"
+      },
+      "address": "博亚纳街区，博亚纳湖街 3 号",
+      "highlight": "中世纪壁画与不同建造阶段的墙体交接",
+      "notice": "按分时入场安排路程。教堂参观区域禁止拍照，中世纪内堂停留限 10 分钟。",
+      "planningFaq": {
+        "question": "先看教堂，还是先去国家历史博物馆？",
+        "answer": "先把教堂的预约时段排定。国家历史博物馆有独立入口，可另行安排。"
       }
     },
     "mapArea": "ул. Боянско езеро 3, Бояна"
