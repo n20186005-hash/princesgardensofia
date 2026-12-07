@@ -12,5 +12,6 @@ export default {
 	...base,
 	// Run the raw Next.js build internally (instead of recursing into `npm run build`),
 	// so that `opennextjs-cloudflare build` can be wired to the project `build` script.
-	buildCommand: "next build",
+	// OpenNext needs the Webpack client reference manifests for this Next.js version.
+	buildCommand: "next build --webpack",
 };
