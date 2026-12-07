@@ -1,10 +1,15 @@
-import { useTranslations, useMessages } from 'next-intl';
+import Link from 'next/link';
+import { guidePath } from '@/config/nearby';
+import { useLocale, useTranslations, useMessages } from 'next-intl';
 
 /**
  * 周边语义集群板块：围绕景点建立“Landmarks & Attractions Around …”
  * 的语义网络，将周边核心地标与景点（全称/城市）在正文中绑定。
  */
+const linkedLandmarks = ['sofia-university', 'alexander-nevsky-cathedral'];
+
 export default function LandmarksSection() {
+  const locale = useLocale();
   const t = useTranslations('landmarks');
   const messages = useMessages() as any;
   const items = (messages?.landmarks?.items || []) as Array<{
@@ -50,7 +55,9 @@ export default function LandmarksSection() {
                 className="font-display text-lg font-semibold leading-snug"
                 style={{ color: 'var(--text-primary)' }}
               >
-                {item.name}
+                {linkedLandmarks[i] ? (
+                  <Link className="underline underline-offset-4" href={`/${locale}${guidePath(linkedLandmarks[i])}`}>{item.name}</Link>
+                ) : item.name}
               </h3>
               <p
                 className="text-sm leading-relaxed flex-1"

@@ -1,0 +1,170 @@
+import type { Metadata } from 'next';
+import Image from 'next/image';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { setRequestLocale } from 'next-intl/server';
+import type { ReactNode } from 'react';
+import Footer from '@/components/Footer';
+import Header from '@/components/Header';
+import { groups, guideMap, guidePath, nearbyAlternates, nearbyPath, nearbyPlaces, onwardStops, venueInfo, visitDetails } from '@/config/nearby';
+import { nearbyCopy } from '@/config/nearby-copy';
+import { site } from '@/config/site';
+import type { Locale } from '@/i18n/routing';
+
+type Props = { params: Promise<{ locale: Locale; slug: string }> };
+type Kind = keyof (typeof nearbyCopy)['en']['kinds'];
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return nearbyPlaces.map(({ slug }) => ({ slug }));
+}
+
+function findPlace(slug: string) {
+  const place = nearbyPlaces.find((entry) => entry.slug === slug);
+  if (!place) notFound();
+  return place;
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale, slug } = await params;
+  const place = findPlace(slug);
+  const { name, intro } = place[locale];
+  const alternates = nearbyAlternates(locale, guidePath(slug));
+  const title = `${name} | ${locale === 'zh' ? '索菲亚游览指南' : locale === 'bg' ? 'Пътеводител за София' : 'Sofia Visitor Guide'}`;
+  const images = place.photo ? [{ url: `/nearby/${slug}.webp`, alt: name }] : [];
+  return {
+    title, description: intro, alternates,
+    openGraph: { title, description: intro, url: alternates.canonical, images },
+    twitter: { card: 'summary_large_image', title, description: intro, images },
+  };
+}
+
+function GuideSection({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <section className="border-b py-8 leading-relaxed" style={{ borderColor: 'var(--border-color)' }}>
+      <h2 className="mb-4 font-display text-2xl font-semibold sm:text-3xl">{title}</h2>
+      {children}
+    </section>
+  );
+}
+
+export default async function GuidePage({ params }: Props) {
+  const { locale, slug } = await params;
+  setRequestLocale(locale);
+  const place = findPlace(slug);
+  const { name, intro, tip } = place[locale];
+  const copy = nearbyCopy[locale];
+  const kind = place.kind as Kind;
+  const map = guideMap(place);
+  const venue = venueInfo[slug];
+  const source = venue?.url ?? place.source;
+  const index = nearbyPlaces.indexOf(place);
+  const groupIndex = groups.findIndex(({ end }) => index < end);
+  const group = groups[groupIndex];
+  const groupPlaces = nearbyPlaces.slice(groups[groupIndex - 1]?.end ?? 0, group.end);
+  const related = groupPlaces
+    .filter((entry) => entry.slug !== slug)
+    .sort((first, second) => Math.abs(nearbyPlaces.indexOf(first) - index) - Math.abs(nearbyPlaces.indexOf(second) - index))
+    .slice(0, 3);
+  const pairedPlace = nearbyPlaces.find((entry) => entry.slug === onwardStops[slug]) ?? related[0];
+  const paired = <Link className="underline" href={`/${locale}${guidePath(pairedPlace.slug)}`}>{pairedPlace[locale].name}</Link>;
+  const indoors = kind === 'museum' || kind === 'zoo' || kind === 'market';
+  const visit = visitDetails[slug];
+  const station = visit?.station ?? group.station;
+  const hours = visit?.hours?.[locale] ?? (indoors ? copy.venueHours : kind === 'church' ? copy.worshipHours : copy.publicHours);
+  const fee = visit?.fee?.[locale] ?? (kind === 'market' ? copy.publicFee : indoors ? copy.venueFee : kind === 'church' ? copy.worshipFee : kind === 'exterior' ? copy.exteriorFee : copy.publicFee);
+  const approach = <>{copy.approach} <bdi>{place.address}</bdi>.</>;
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'TouristAttraction',
+    name,
+    description: intro,
+    url: nearbyAlternates(locale, guidePath(slug)).canonical,
+    inLanguage: locale,
+    ...(place.photo && { image: `${site.url}/nearby/${slug}.webp` }),
+    hasMap: map,
+    address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'Sofia', addressCountry: 'BG' },
+  };
+
+  return (
+    <>
+      <Header />
+      <main>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
+        <section className="relative isolate flex min-h-[27rem] items-end bg-[#234830] pt-24 text-white">
+          {place.photo && (
+            <>
+              <Image fill priority sizes="100vw" src={`/nearby/${slug}.webp`} alt={name} className="-z-20 object-cover" />
+              <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/90 to-black/45" />
+            </>
+          )}
+          <div className="mx-auto w-full max-w-5xl px-6 pb-12">
+            <nav className="mb-4 flex flex-wrap gap-x-4 gap-y-2 text-sm underline">
+              <Link href={`/${locale}`}>{copy.home}</Link>
+              <Link href={`/${locale}${nearbyPath}`}>{copy.all}</Link>
+            </nav>
+            <h1 className="font-display text-4xl font-semibold sm:text-6xl">{name}</h1>
+            <p className="mt-4 max-w-2xl text-lg">{intro}</p>
+            <p className="mt-4 text-sm">{hours}</p>
+            <div className="mt-4 flex flex-wrap gap-3">
+              <a className="rounded-full bg-white/20 px-4 py-2" href={map}>{copy.map}</a>
+              <a className="rounded-full bg-white/20 px-4 py-2" href="#reviews">{copy.reviews}</a>
+            </div>
+          </div>
+        </section>
+        <div className="mx-auto max-w-5xl px-6 pb-12">
+          <GuideSection title={copy.about}>
+            {venue?.operator && <p className="mb-3"><strong>{copy.operator}</strong> · {venue.operator[locale]}</p>}
+            <p>{place[locale].detail}</p>
+          </GuideSection>
+          <GuideSection title={copy.basics}>
+            <dl className="grid gap-5 sm:grid-cols-3">
+              {[[copy.address, place.address], [copy.type, copy.kinds[kind]], [copy.stay, copy.times[kind]]].map(([label, value]) => (
+                <div key={label}><dt className="font-semibold">{label}</dt><dd>{value}</dd></div>
+              ))}
+            </dl>
+          </GuideSection>
+          <GuideSection title={copy.hours}><p>{hours}</p><a className="underline" href={source}>{copy.source}</a></GuideSection>
+          <GuideSection title={copy.tickets}><p>{fee}</p></GuideSection>
+          <GuideSection title={copy.transport}>
+            <p>{station ? `${copy.metro} · ${station}.` : copy.cityAccess}</p>
+            <p className="mt-2">{approach}</p>
+            <a className="underline" href="https://www.metropolitan.bg/en/scheme/metro-map"> {copy.transit}</a>
+          </GuideSection>
+          <GuideSection title={copy.route}>
+            <ol className="list-decimal space-y-2 pl-5">
+              <li>{approach}</li>
+              <li>{tip}</li>
+              <li>{copy.next} {paired}.</li>
+            </ol>
+          </GuideSection>
+          <GuideSection title={copy.photography}>
+            <p>{tip}</p>
+            {place.photo && <a className="mt-2 inline-block underline" href={place.photo}>{copy.photo}</a>}
+          </GuideSection>
+          <div id="reviews" className="scroll-mt-20">
+            <GuideSection title={copy.reviews}>
+              <a href={map} className="underline">{copy.reviewLink}</a>
+            </GuideSection>
+          </div>
+          <GuideSection title={copy.faq}>
+            <dl className="space-y-4">
+              {[[copy.arrive, approach], [copy.cost, fee], [copy.timing, hours], [copy.photoQ, tip], [copy.combine, paired]].map(([question, answer], questionIndex) => (
+                <div key={questionIndex}><dt className="font-semibold">{question}</dt><dd>{answer}</dd></div>
+              ))}
+            </dl>
+          </GuideSection>
+          <GuideSection title={copy.related}>
+            <ul className="space-y-2">
+              {related.map((entry) => (
+                <li key={entry.slug}><Link className="underline" href={`/${locale}${guidePath(entry.slug)}`}>{entry[locale].name}</Link></li>
+              ))}
+            </ul>
+          </GuideSection>
+        </div>
+      </main>
+      <Footer />
+    </>
+  );
+}

@@ -1,0 +1,802 @@
+[
+  {
+    "slug": "eagles-bridge",
+    "source": "https://en.wikipedia.org/wiki/Eagles%27_Bridge,_Sofia",
+    "address": "Orlov Most",
+    "kind": "bridge",
+    "photo": "https://commons.wikimedia.org/wiki/File:Adlerbr%C3%BCcke_Sofia_2012_PD_12.jpg",
+    "en": {
+      "name": "Eagles Bridge",
+      "intro": "Four bronze eagles mark the bridge over the Perlovska River and the eastern gateway to the old centre.",
+      "tip": "Use the pavement beside the river to frame an eagle and its pedestal without stepping into traffic.",
+      "detail": "The bridge opened in 1891. The four eagle columns are easiest to compare from the adjoining sidewalks, with a separate crossing leading south to Borisova Gradina."
+    },
+    "bg": {
+      "name": "Орлов мост",
+      "intro": "Четири бронзови орела бележат моста над Перловската река и източния вход към стария център.",
+      "tip": "Снимайте орел с постамента му от тротоара край реката, без да слизате на платното.",
+      "detail": "Мостът е открит през 1891 г. Четирите колони с орли се виждат от съседните тротоари, а през пешеходната пътека на юг се стига до Борисовата градина."
+    },
+    "zh": {
+      "name": "鹰桥",
+      "intro": "四只青铜鹰立在佩尔洛夫斯卡河桥头，标志着老城的东入口。",
+      "tip": "从河边人行道拍一只鹰及其底座，避开车道。",
+      "detail": "桥于 1891 年启用。沿两侧人行道可对照四根鹰柱，从南侧人行横道继续便到鲍里斯花园。"
+    }
+  },
+  {
+    "slug": "doctors-garden",
+    "source": "https://en.wikipedia.org/wiki/Doctors%27_Garden",
+    "address": "Shipka St",
+    "kind": "park",
+    "photo": "https://commons.wikimedia.org/wiki/File:Sofia-Doctors-garden-war-monument.jpg",
+    "en": {
+      "name": "Doctors’ Garden",
+      "intro": "The stone pyramid commemorates medical personnel who died in the Russo-Turkish War of 1877–78.",
+      "tip": "Walk the paths around the monument and look for the names on the stone blocks.",
+      "detail": "This compact garden sits between Shipka and Oborishte streets. Make the memorial the centre of a short loop and leave the perimeter paths for your walk back toward the university."
+    },
+    "bg": {
+      "name": "Докторска градина",
+      "intro": "Каменната пирамида почита медиците, загинали в Руско-турската война от 1877–1878 г.",
+      "tip": "Обиколете паметника по алеите и потърсете имената върху каменните блокове.",
+      "detail": "Малката градина е между улиците „Шипка“ и „Оборище“. Направете кратка обиколка около паметника и се върнете към университета по периферните алеи."
+    },
+    "zh": {
+      "name": "医生花园",
+      "intro": "石砌金字塔纪念在 1877 至 1878 年俄土战争中殉职的医务人员。",
+      "tip": "沿小径绕纪念碑一圈，找找刻在石块上的姓名。",
+      "detail": "小花园位于希普卡街与奥博里什特街之间。以纪念碑为中心绕一小圈，回大学时再走公园边缘的小径。"
+    }
+  },
+  {
+    "slug": "borisova-gradina",
+    "source": "https://en.wikipedia.org/wiki/Borisova_Gradina",
+    "address": "Tsarigradsko Shose, Orlov Most entrance",
+    "kind": "park",
+    "photo": "https://commons.wikimedia.org/wiki/File:Borisova-garden-lily-lake.JPG",
+    "en": {
+      "name": "Borisova Gradina",
+      "intro": "Wooded paths extend well beyond the formal lawns near Eagles Bridge.",
+      "tip": "Enter from Eagles Bridge and choose the main avenues for an easy return to the same entrance.",
+      "detail": "The garden grew from a late nineteenth-century project into an extensive city park. The Lily Lake makes a useful short-walk destination before the deeper woodland paths."
+    },
+    "bg": {
+      "name": "Борисова градина",
+      "intro": "Гористите алеи продължават далеч след оформените тревни площи при Орлов мост.",
+      "tip": "Влезте откъм Орлов мост и се придържайте към главните алеи за лесно връщане.",
+      "detail": "Градината възниква в края на XIX век и се разраства в голям градски парк. Езерото с лилиите е удобна цел за кратка разходка преди по-отдалечените горски алеи."
+    },
+    "zh": {
+      "name": "鲍里斯花园",
+      "intro": "越过鹰桥入口附近的规整草坪，步道深入大片林地。",
+      "tip": "从鹰桥进入，沿主步道走，返程容易找到原入口。",
+      "detail": "公园起于 19 世纪末，后来扩展成大型城市绿地。若只想短走，可把睡莲池作为折返点，林地深处的步道留给下一次。"
+    }
+  },
+  {
+    "slug": "sofia-university",
+    "source": "https://en.wikipedia.org/wiki/Sofia_University",
+    "address": "15 Tsar Osvoboditel Blvd",
+    "kind": "exterior",
+    "photo": "https://commons.wikimedia.org/wiki/File:Sofia_University_panorama_2.jpg",
+    "en": {
+      "name": "Sofia University Rectorate",
+      "intro": "The two seated figures at the main staircase honour benefactors Evlogi and Hristo Georgiev.",
+      "tip": "View the facade from the boulevard and leave the staircase clear for university users.",
+      "detail": "Read the building as a working campus: the main entrance, broad staircase and paired statues are the features to see on this street-level stop."
+    },
+    "bg": {
+      "name": "Ректорат на Софийския университет",
+      "intro": "Двете седнали фигури до стълбището изобразяват дарителите Евлоги и Христо Георгиеви.",
+      "tip": "Разгледайте фасадата от булеварда и оставете стълбището свободно за посетителите на университета.",
+      "detail": "Това е действащ университет: при разходката по улицата обърнете внимание на главния вход, широкото стълбище и двете статуи."
+    },
+    "zh": {
+      "name": "索菲亚大学校本部",
+      "intro": "主阶梯旁的两尊坐像纪念捐资办学的格奥尔基耶夫兄弟。",
+      "tip": "在大道一侧欣赏立面，给师生和访客留出阶梯通道。",
+      "detail": "这里依然是大学校舍。街边游览时看主入口、宽阶梯和两尊雕像，就能读懂建筑的正面布局。"
+    }
+  },
+  {
+    "slug": "alexander-nevsky-cathedral",
+    "source": "https://en.wikipedia.org/wiki/Alexander_Nevsky_Cathedral,_Sofia",
+    "address": "St Alexander Nevsky Sq",
+    "kind": "church",
+    "photo": "https://commons.wikimedia.org/wiki/File:Catedral_de_Alejandro_Nevski_--_2019_--_Sof%C3%ADa%2C_Bulgaria.jpg",
+    "en": {
+      "name": "Alexander Nevsky Cathedral",
+      "intro": "Layered domes and a gilded bell tower give the cathedral its distinctive silhouette across the square.",
+      "tip": "Start at the edge of the square for a full view of the domes, then circle to the main doors.",
+      "detail": "The cathedral was built as a memorial and has a Neo-Byzantine plan. Treat the icon collection in the crypt as its own museum stop when planning your time."
+    },
+    "bg": {
+      "name": "Храм-паметник „Св. Александър Невски“",
+      "intro": "Куполите на различна височина и позлатената камбанария очертават силуета на храма над площада.",
+      "tip": "Започнете от края на площада за общ изглед към куполите, после обиколете до главния вход.",
+      "detail": "Храмът е издигнат като паметник и има неовизантийски план. Предвидете отделно време за музейната колекция от икони в криптата."
+    },
+    "zh": {
+      "name": "亚历山大·涅夫斯基大教堂",
+      "intro": "高低错落的穹顶和镀金钟楼构成广场上醒目的天际线。",
+      "tip": "先在广场边缘看完整穹顶群，再沿外侧走到正门。",
+      "detail": "这座新拜占庭式教堂兼有纪念功能。想看地下室的圣像收藏，请给独立展览另留参观时间。"
+    }
+  },
+  {
+    "slug": "saint-sophia-basilica",
+    "source": "https://en.wikipedia.org/wiki/Saint_Sophia_Church,_Sofia",
+    "address": "2 Parizh St",
+    "kind": "church",
+    "photo": "https://commons.wikimedia.org/wiki/File:StSophiaChurch-Sofia-10.jpg",
+    "en": {
+      "name": "Saint Sofia Basilica",
+      "intro": "The early Christian brick basilica gave Sofia its name and stands above the remains of an ancient necropolis.",
+      "tip": "Look for the plain brickwork outside and allow a separate stop for the underground archaeological level.",
+      "detail": "The low brick form is a striking counterpart to the domes of Alexander Nevsky. Visiting the two together shows how different periods shaped the same square."
+    },
+    "bg": {
+      "name": "Базилика „Света София“",
+      "intro": "Раннохристиянската тухлена базилика дава името на София и стои над останките на древен некропол.",
+      "tip": "Разгледайте семплия тухлен градеж отвън и отделете време за подземното археологическо ниво.",
+      "detail": "Ниската тухлена базилика контрастира с куполите на „Св. Александър Невски“. Двата храма показват как различни епохи са оформили един и същ площад."
+    },
+    "zh": {
+      "name": "圣索菲亚大教堂",
+      "intro": "这座早期基督教砖砌教堂为索菲亚城赋名，下方保存着古代墓地遗迹。",
+      "tip": "先看外部朴素的砖墙，再单独留时间参观地下考古层。",
+      "detail": "低矮的砖砌长堂与亚历山大·涅夫斯基教堂的穹顶很不一样。两处一起走，能看出不同历史时期如何塑造同一广场。"
+    }
+  },
+  {
+    "slug": "kvadrat-500",
+    "source": "https://nationalgallery.bg/visiting/kvadrat-500/",
+    "address": "1 19th February St",
+    "kind": "museum",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kvadrat_500.jpg",
+    "en": {
+      "name": "Kvadrat 500",
+      "intro": "This National Gallery branch places Bulgarian art alongside works from Europe, Asia, Africa and the Americas.",
+      "tip": "Choose a few galleries before you start and keep time for the Bulgarian collection.",
+      "detail": "The gallery opened in 2015, bringing collections previously displayed separately under one roof. It is the better starting point for a broad survey of the National Gallery’s holdings."
+    },
+    "bg": {
+      "name": "Квадрат 500",
+      "intro": "Този филиал на Националната галерия представя българско изкуство редом с творби от Европа, Азия, Африка и Америка.",
+      "tip": "Изберете няколко зали предварително и оставете време за българската колекция.",
+      "detail": "Галерията отваря през 2015 г. и събира под един покрив колекции, показвани по-рано отделно. Тук е удобно да започнете с по-широк поглед към фондовете на Националната галерия."
+    },
+    "zh": {
+      "name": "国家美术馆 500 广场馆",
+      "intro": "国家美术馆的这座分馆把保加利亚艺术与欧美、亚洲及非洲作品并置展出。",
+      "tip": "入馆前选好几间展厅，给保加利亚艺术收藏留足时间。",
+      "detail": "这座展馆于 2015 年开放，把原来分开陈列的收藏聚到一处。想先了解国家美术馆收藏的整体面貌，适合从这里开始。"
+    }
+  },
+  {
+    "slug": "tsar-liberator-monument",
+    "source": "https://en.wikipedia.org/wiki/Monument_to_the_Tsar_Liberator",
+    "address": "Narodno Sabranie Sq",
+    "kind": "exterior",
+    "photo": "https://commons.wikimedia.org/wiki/File:Tzar_Liberator_Monument_Sofia_1a.jpg",
+    "en": {
+      "name": "Tsar Liberator Monument",
+      "intro": "The equestrian figure represents Alexander II; bronze reliefs wrap the base below it.",
+      "tip": "View the reliefs from the pedestrian side of the square, then step back for the horse and rider.",
+      "detail": "The monument stands across from the historic National Assembly building. That relationship is clearer from the edge of the square than from directly below the pedestal."
+    },
+    "bg": {
+      "name": "Паметник на Цар Освободител",
+      "intro": "Конната фигура представя Александър II, а бронзови релефи обхващат постамента.",
+      "tip": "Разгледайте релефите откъм пешеходната част на площада, после се отдалечете за общ поглед към конника.",
+      "detail": "Паметникът е срещу историческата сграда на Народното събрание. Връзката между тях се вижда по-добре от края на площада, отколкото под постамента."
+    },
+    "zh": {
+      "name": "解放者沙皇纪念碑",
+      "intro": "骑马像描绘亚历山大二世，底座环绕着青铜浮雕。",
+      "tip": "从广场人行区看底座浮雕，再退远取骑马像全景。",
+      "detail": "纪念碑与历史上的国民议会大楼相对。从广场边缘可同时理解两者的布局，在底座下反而看不全。"
+    }
+  },
+  {
+    "slug": "battenberg-mausoleum",
+    "source": "https://en.wikipedia.org/wiki/Battenberg_Mausoleum",
+    "address": "81 Vasil Levski Blvd",
+    "kind": "museum",
+    "photo": "https://commons.wikimedia.org/wiki/File:Battenberg_Mausoleum_Sofia_7.jpg",
+    "en": {
+      "name": "Battenberg Mausoleum",
+      "intro": "The domed memorial houses the tomb of Alexander of Battenberg, the first prince of modern Bulgaria.",
+      "tip": "Begin at the boulevard gate and look back from the path to see how the dome sits above the entrance.",
+      "detail": "This is a small memorial, so pair it with an open-air stop nearby and leave time at the gate to read the commemorative details before moving on."
+    },
+    "bg": {
+      "name": "Мавзолей на Александър Батенберг",
+      "intro": "Куполният мемориал пази гроба на Александър Батенберг, първия княз на съвременна България.",
+      "tip": "Започнете от портата на булеварда и погледнете от алеята как куполът се издига над входа.",
+      "detail": "Мавзолеят е малък мемориал. Съчетайте го с близка спирка на открито и отделете време да прочетете надписите край входа."
+    },
+    "zh": {
+      "name": "巴滕贝格陵墓",
+      "intro": "圆顶纪念建筑内安葬着现代保加利亚首任亲王亚历山大·巴滕贝格。",
+      "tip": "从大道旁的大门进入，在小径上回望，观察圆顶与入口的关系。",
+      "detail": "陵墓规模不大，适合和附近户外景点连走。到门口先留几分钟，读过纪念铭文再继续。"
+    }
+  },
+  {
+    "slug": "national-library",
+    "source": "https://en.wikipedia.org/wiki/SS._Cyril_and_Methodius_National_Library",
+    "address": "88 Vasil Levski Blvd",
+    "kind": "exterior",
+    "photo": "https://commons.wikimedia.org/wiki/File:SS._Cyril_and_Methodius_National_Library_2012_PD_2.jpg",
+    "en": {
+      "name": "National Library of Saints Cyril and Methodius",
+      "intro": "The statue of the two saints stands in front of Bulgaria’s national library, which holds manuscripts and early printed books.",
+      "tip": "Use the forecourt for a view of the statue against the columned facade.",
+      "detail": "The forecourt is a distinct stop on Vasil Levski Boulevard. If you intend to consult collections or attend an exhibition, check the library’s separate visitor arrangements."
+    },
+    "bg": {
+      "name": "Национална библиотека „Св. св. Кирил и Методий“",
+      "intro": "Статуята на двамата светци стои пред националната библиотека, която пази ръкописи и старопечатни книги.",
+      "tip": "От площада отпред се вижда статуята на фона на фасадата с колони.",
+      "detail": "Площадът пред библиотеката е отделна спирка по бул. „Васил Левски“. За работа с фондовете или посещение на изложба проверете условията на библиотеката."
+    },
+    "zh": {
+      "name": "圣西里尔与美多德国家图书馆",
+      "intro": "两位圣人的雕像立在国家图书馆前，馆内收藏手稿与早期印本。",
+      "tip": "在前庭把双圣雕像和柱廊立面纳入同一画面。",
+      "detail": "图书馆前庭是瓦西尔·列夫斯基大道上的独立一站。查阅馆藏或参观展览前，先看图书馆的访客安排。"
+    }
+  },
+  {
+    "slug": "natural-history-museum",
+    "source": "https://en.wikipedia.org/wiki/National_Museum_of_Natural_History,_Bulgaria",
+    "address": "1 Tsar Osvoboditel Blvd",
+    "kind": "museum",
+    "photo": "https://commons.wikimedia.org/wiki/File:Natural-history-sofia-ifb.JPG",
+    "en": {
+      "name": "National Museum of Natural History",
+      "intro": "The Bulgarian Academy of Sciences museum brings zoology, minerals and fossils into one central Sofia stop.",
+      "tip": "Pick the animal or mineral displays first if you are visiting with children and have limited time.",
+      "detail": "The museum’s collections span several floors. Pick a theme with your group at the entrance so you can allow more time for a favourite gallery."
+    },
+    "bg": {
+      "name": "Национален природонаучен музей",
+      "intro": "Музеят на БАН събира зоология, минерали и фосили в центъра на София.",
+      "tip": "Ако сте с деца и времето е кратко, започнете със залите за животни или минерали.",
+      "detail": "Колекциите заемат няколко етажа. Изберете тема още при входа, за да оставите повече време за любимата зала."
+    },
+    "zh": {
+      "name": "国家自然史博物馆",
+      "intro": "保加利亚科学院的这座博物馆集中展示动物、矿物与化石。",
+      "tip": "带孩子且时间有限时，先选动物馆或矿物展区。",
+      "detail": "展览分布在数层。进门和同行者先选主题，把更多时间留给最感兴趣的展厅。"
+    }
+  },
+  {
+    "slug": "russian-church",
+    "source": "https://en.wikipedia.org/wiki/Russian_Church,_Sofia",
+    "address": "3 Tsar Osvoboditel Blvd",
+    "kind": "church",
+    "photo": "https://commons.wikimedia.org/wiki/File:Russian_Church_Sofia_Bulgaria_Morning.JPG",
+    "en": {
+      "name": "Church of Saint Nicholas the Miracle-Maker",
+      "intro": "Gilded onion domes and green roofs distinguish this Russian Orthodox church on Tsar Osvoboditel Boulevard.",
+      "tip": "Take an oblique view from the pavement so the domes read separately above the roof.",
+      "detail": "The small church fronts a busy boulevard. Pair this compact exterior stop with the Natural History Museum next door, then walk west toward the former palace."
+    },
+    "bg": {
+      "name": "Руска църква „Св. Николай Чудотворец“",
+      "intro": "Позлатените луковични куполи и зелените покриви отличават руския православен храм на бул. „Цар Освободител“.",
+      "tip": "Застанете под ъгъл на тротоара, за да се откроят отделните куполи над покрива.",
+      "detail": "Малкият храм е на оживен булевард. Съчетайте краткия поглед отвън с Природонаучния музей до него, после продължете на запад към бившия дворец."
+    },
+    "zh": {
+      "name": "圣尼古拉俄式教堂",
+      "intro": "金色洋葱顶与绿色屋面，让这座俄式东正教堂在解放者沙皇大道上格外醒目。",
+      "tip": "从人行道斜拍，让各座穹顶在屋线上方彼此分开。",
+      "detail": "小教堂面向繁忙大道。看完外观可顺访隔壁自然史博物馆，再向西走到旧王宫。"
+    }
+  },
+  {
+    "slug": "ivan-vazov-theatre",
+    "source": "https://en.wikipedia.org/wiki/Ivan_Vazov_National_Theatre",
+    "address": "5 Dyakon Ignatiy St",
+    "kind": "exterior",
+    "photo": "https://commons.wikimedia.org/wiki/File:IvanVazov_National_Theatre_7.jpg",
+    "en": {
+      "name": "Ivan Vazov National Theatre",
+      "intro": "A classical columned portico faces the City Garden and its fountain.",
+      "tip": "Frame the facade from the garden side and book a performance separately if you want to see the auditorium.",
+      "detail": "The theatre opened in 1907. Behind the garden-facing columns is a working playhouse, so the exterior and a ticketed performance fit two different schedules."
+    },
+    "bg": {
+      "name": "Народен театър „Иван Вазов“",
+      "intro": "Класическият портик с колони гледа към Градската градина и нейния фонтан.",
+      "tip": "Снимайте фасадата откъм градината и купете билет за представление, ако искате да видите салона.",
+      "detail": "Театърът отваря през 1907 г. Зад колоните към градината има действаща сцена, затова разглеждането отвън и посещението на спектакъл се планират отделно."
+    },
+    "zh": {
+      "name": "伊万·瓦佐夫国家剧院",
+      "intro": "古典柱廊正对城市花园和喷泉。",
+      "tip": "从花园一侧拍立面，想进入观众厅则另购演出票。",
+      "detail": "剧院于 1907 年开放，朝向花园的柱廊后方至今仍是演出场所。街边看建筑与购票看戏可以分别安排。"
+    }
+  },
+  {
+    "slug": "city-garden",
+    "source": "https://en.wikipedia.org/wiki/City_Garden,_Sofia",
+    "address": "Dyakon Ignatiy St",
+    "kind": "park",
+    "photo": "https://commons.wikimedia.org/wiki/File:Sofia-garden-kiosk-georgivar.jpg",
+    "en": {
+      "name": "City Garden",
+      "intro": "The central garden is a meeting spot beside the National Theatre, with chess tables and a fountain.",
+      "tip": "Walk the fountain axis, then use a side bench to watch the chess tables without crowding the players.",
+      "detail": "This is a practical rest stop between the galleries and the pedestrian streets. The theatre-facing side is useful for orientation when leaving the garden."
+    },
+    "bg": {
+      "name": "Градска градина",
+      "intro": "Централната градина до Народния театър е място за срещи с шахматни маси и фонтан.",
+      "tip": "Минете по оста на фонтана, после седнете встрани, за да наблюдавате шаха, без да пречите на играчите.",
+      "detail": "Градината е удобно място за почивка между галериите и пешеходните улици. Страната към театъра помага за ориентация на излизане."
+    },
+    "zh": {
+      "name": "索菲亚城市花园",
+      "intro": "这座位于国家剧院旁的中心花园有棋桌和喷泉，也是当地人的会合点。",
+      "tip": "沿喷泉中轴走一段，再到侧边长椅看棋，给棋手留出空间。",
+      "detail": "花园适合在逛展和逛步行街之间休息。离开时认准剧院那一侧，就容易辨认方向。"
+    }
+  },
+  {
+    "slug": "national-gallery-palace",
+    "source": "https://en.wikipedia.org/wiki/National_Art_Gallery,_Bulgaria",
+    "address": "1 Knyaz Alexander I Sq",
+    "kind": "museum",
+    "photo": "https://commons.wikimedia.org/wiki/File:Tzar%27s_Palace_Sofia.jpg",
+    "en": {
+      "name": "National Gallery at the Palace",
+      "intro": "The former royal palace now houses exhibitions in historic rooms facing the city centre.",
+      "tip": "Check the exhibition programme for the Palace branch before choosing a ticket.",
+      "detail": "The building also houses the National Ethnographic Museum. Decide which exhibition you want before entering so the two institutions do not get mixed up in your itinerary."
+    },
+    "bg": {
+      "name": "Национална галерия – Двореца",
+      "intro": "Бившият царски дворец днес приема изложби в историческите си зали в центъра на града.",
+      "tip": "Проверете програмата именно на филиал „Двореца“, преди да изберете билет.",
+      "detail": "Сградата приютява и Националния етнографски музей. Изберете изложбата предварително, за да разграничите двете институции в маршрута си."
+    },
+    "zh": {
+      "name": "国家美术馆旧王宫馆",
+      "intro": "昔日王宫位于市中心，如今在历史厅室中举办艺术展览。",
+      "tip": "购票前确认展览标注的是旧王宫馆。",
+      "detail": "同一建筑里还有国家民族志博物馆。进门前先选想看的展览，路线里也把两个机构分开标记。"
+    }
+  },
+  {
+    "slug": "archaeological-museum",
+    "source": "https://en.wikipedia.org/wiki/National_Archaeological_Museum,_Bulgaria",
+    "address": "2 Saborna St",
+    "kind": "museum",
+    "photo": "https://commons.wikimedia.org/wiki/File:Archaeological_Museum_Sofia_interior.jpg",
+    "en": {
+      "name": "National Archaeological Museum",
+      "intro": "The former Büyük Mosque houses artefacts from prehistoric settlements, Thrace and later periods.",
+      "tip": "Look up at the domed hall before exploring the displays of carved stone and metalwork.",
+      "detail": "Think of the building and the finds as two layers of the same visit. The Ottoman-era hall provides an architectural frame for much older artefacts."
+    },
+    "bg": {
+      "name": "Национален археологически музей",
+      "intro": "В бившата Буюк джамия се пазят находки от праисторически селища, Тракия и по-късни епохи.",
+      "tip": "Погледнете куполите на залата, преди да разгледате каменната пластика и металните предмети.",
+      "detail": "Разгледайте сградата и находките като два пласта на едно посещение. Османската зала дава архитектурна рамка на много по-стари предмети."
+    },
+    "zh": {
+      "name": "国家考古博物馆",
+      "intro": "昔日大清真寺现陈列史前聚落、色雷斯及后续时代的出土文物。",
+      "tip": "先抬头看展厅穹顶，再看石刻与金属器展柜。",
+      "detail": "建筑和出土文物是同一次参观的两层内容。奥斯曼时期的大厅，为年代久远得多的展品提供了空间背景。"
+    }
+  },
+  {
+    "slug": "saint-george-rotunda",
+    "source": "https://en.wikipedia.org/wiki/Church_of_St._George,_Sofia",
+    "address": "2 Knyaz Dondukov Blvd courtyard",
+    "kind": "church",
+    "photo": "https://commons.wikimedia.org/wiki/File:StGeorgeRotundaSofia.JPG",
+    "en": {
+      "name": "Saint George Rotunda",
+      "intro": "The round red-brick church survives among Roman remains in a courtyard behind the administrative buildings.",
+      "tip": "Use the public courtyard approach and step back to capture the rotunda with the surrounding ruins.",
+      "detail": "The early brick building was later used as a church. The courtyard setting lets you compare its round plan with the lines of the excavated Roman walls."
+    },
+    "bg": {
+      "name": "Ротонда „Свети Георги“",
+      "intro": "Кръглата червена тухлена църква е сред римски останки във вътрешен двор зад административните сгради.",
+      "tip": "Влезте през обществения подход към двора и се отдалечете за кадър с ротондата и руините.",
+      "detail": "Ранната тухлена сграда по-късно е използвана като църква. В двора можете да сравните кръглия ѝ план с линиите на разкритите римски зидове."
+    },
+    "zh": {
+      "name": "圣乔治圆形教堂",
+      "intro": "红砖圆形教堂藏在行政建筑后方的庭院里，周围保留着罗马遗迹。",
+      "tip": "从公共通道进入庭院，退后几步把圆堂及周围遗迹一同拍下。",
+      "detail": "这座早期砖砌建筑后来用作教堂。从庭院可将它的圆形平面与发掘出的罗马墙基线条相对照。"
+    }
+  },
+  {
+    "slug": "saint-nedelya-cathedral",
+    "source": "https://en.wikipedia.org/wiki/Sveta_Nedelya_Church",
+    "address": "20 Sveta Nedelya Sq",
+    "kind": "church",
+    "photo": "https://commons.wikimedia.org/wiki/File:StNedelyaChurch_Sofia.jpg",
+    "en": {
+      "name": "Saint Nedelya Cathedral",
+      "intro": "The domed Orthodox cathedral anchors the square where the pedestrian route meets the old centre.",
+      "tip": "Stand at the edge of the square for the whole dome and save the doorway for visitors entering the church.",
+      "detail": "The church occupies a central crossroads between Serdika and Vitosha Boulevard. The square works well as a meeting point before a pedestrian route south."
+    },
+    "bg": {
+      "name": "Катедрален храм „Света Неделя“",
+      "intro": "Куполният православен храм е средоточие на площада, където пешеходният маршрут достига стария център.",
+      "tip": "Застанете в края на площада за поглед към целия купол и оставете входа свободен.",
+      "detail": "Храмът заема централно кръстовище между „Сердика“ и бул. „Витоша“. Площадът е удобна среща преди пешеходен маршрут на юг."
+    },
+    "zh": {
+      "name": "圣内德利娅主教座堂",
+      "intro": "带穹顶的东正教主教座堂坐落在步行街通往老城的广场上。",
+      "tip": "在广场边缘拍完整穹顶，把门口留给进出教堂的人。",
+      "detail": "教堂位于塞尔迪卡与维托沙大道之间的中心路口，适合约在广场集合后向南步行。"
+    }
+  },
+  {
+    "slug": "banya-bashi-mosque",
+    "source": "https://en.wikipedia.org/wiki/Banya_Bashi_Mosque",
+    "address": "18 Maria Luiza Blvd",
+    "kind": "church",
+    "photo": "https://commons.wikimedia.org/wiki/File:Banya_Bashi_Mosque_Sofia.jpg",
+    "en": {
+      "name": "Banya Bashi Mosque",
+      "intro": "The Ottoman mosque’s dome and single minaret stand beside Sofia’s former mineral baths.",
+      "tip": "Use the pedestrian space by Banski Square for a clear exterior view and avoid interrupting prayer.",
+      "detail": "The mosque was built in the sixteenth century. Walking from the market hall to the baths puts its central dome, tall minaret and low entrance range in context."
+    },
+    "bg": {
+      "name": "Баня баши джамия",
+      "intro": "Куполът и единичното минаре на османската джамия се издигат до бившата минерална баня.",
+      "tip": "За общ изглед използвайте пешеходната зона при площад „Бански“ и не прекъсвайте молитвата.",
+      "detail": "Джамията е от XVI век. По пътя от Халите към банята се вижда как централният купол, минарето и ниската входна част оформят сградата."
+    },
+    "zh": {
+      "name": "巴尼亚巴希清真寺",
+      "intro": "奥斯曼时期的清真寺有一座穹顶与一座宣礼塔，紧邻旧矿泉浴场。",
+      "tip": "从班斯基广场步行区看外观，避开礼拜时段的室内参观。",
+      "detail": "清真寺建于 16 世纪。从市场大厅走到旧浴场，可以连贯地看清中央穹顶、宣礼塔与较低的入口建筑。"
+    }
+  },
+  {
+    "slug": "sofia-synagogue",
+    "source": "https://en.wikipedia.org/wiki/Sofia_Synagogue",
+    "address": "18 Ekzarh Yosif St",
+    "kind": "church",
+    "photo": "https://commons.wikimedia.org/wiki/File:Sofia_Synagogue_11c.jpg",
+    "en": {
+      "name": "Sofia Synagogue",
+      "intro": "The Moorish Revival synagogue sits close to the Central Market Hall, with a large central dome.",
+      "tip": "Check visiting arrangements before going inside and use the opposite pavement for the facade.",
+      "detail": "Dating to 1909, the synagogue sits on a quieter side street. Look for the building on Ekzarh Yosif Street after crossing from the market side at a marked crossing."
+    },
+    "bg": {
+      "name": "Софийска синагога",
+      "intro": "Синагогата в неомавритански стил има голям централен купол и е близо до Централните хали.",
+      "tip": "Проверете условията за посещение на интериора, а за фасадата застанете на отсрещния тротоар.",
+      "detail": "Синагогата от 1909 г. е на по-тиха странична улица. От Халите пресечете на обозначеното място и потърсете сградата на ул. „Екзарх Йосиф“."
+    },
+    "zh": {
+      "name": "索菲亚犹太会堂",
+      "intro": "摩尔复兴风格的会堂靠近中央市场，拥有一座高大的中央穹顶。",
+      "tip": "入内前查看参观安排，拍立面可站在马路对面的人行道上。",
+      "detail": "会堂建于 1909 年，位于较安静的支路。从市场一侧经标线过街，再沿约瑟夫总教主街找建筑。"
+    }
+  },
+  {
+    "slug": "central-market-hall",
+    "source": "https://en.wikipedia.org/wiki/Central_Sofia_Market_Hall",
+    "address": "25 Maria Luiza Blvd",
+    "kind": "market",
+    "photo": "https://commons.wikimedia.org/wiki/File:CentralMarketHall-Sofia-C.jpg",
+    "en": {
+      "name": "Central Market Hall",
+      "intro": "The historic indoor market is recognisable by its clock tower and arched entrance.",
+      "tip": "Look up at the clock before entering, and keep the aisles clear if stopping for photographs.",
+      "detail": "The covered hall opened in the early twentieth century. The market is a sheltered pause on a walk between the synagogue and the old bathhouse."
+    },
+    "bg": {
+      "name": "Централни софийски хали",
+      "intro": "Историческите покрити хали се разпознават по часовниковата кула и сводестия вход.",
+      "tip": "Погледнете часовника преди да влезете и оставете проходите свободни, ако снимате.",
+      "detail": "Покритите хали отварят в началото на XX век. Пазарът осигурява подслон по маршрута между синагогата и старата баня."
+    },
+    "zh": {
+      "name": "索菲亚中央市场大厅",
+      "intro": "这座历史室内市场以钟楼和拱形入口为标志。",
+      "tip": "进门前抬头看钟楼，在室内拍照时给通道留出空间。",
+      "detail": "市场大厅于 20 世纪初开放。走在犹太会堂与旧浴场之间，可在有顶的市场内停留休息。"
+    }
+  },
+  {
+    "slug": "central-mineral-baths",
+    "source": "https://en.wikipedia.org/wiki/Sofia_Central_Mineral_Baths",
+    "address": "1 Banski Sq",
+    "kind": "museum",
+    "photo": "https://commons.wikimedia.org/wiki/File:Zentralbad_Sofia_Oct_2012_PD_IMG_1683.jpg",
+    "en": {
+      "name": "Central Mineral Baths and Sofia History Museum",
+      "intro": "Sofia’s Regional History Museum occupies this former public bathhouse, known for its colourful ceramic facade.",
+      "tip": "Start in Banski Square for the facade and enter for the city-history displays.",
+      "detail": "The building’s history as a bathhouse is part of the visit even if you only stop in the square. Inside, the museum turns the focus to Sofia’s civic history."
+    },
+    "bg": {
+      "name": "Централна минерална баня и Музей за история на София",
+      "intro": "Регионалният исторически музей – София заема бившата обществена баня с цветна керамична украса.",
+      "tip": "Започнете от площад „Бански“ за поглед към фасадата и влезте за експозициите за историята на града.",
+      "detail": "Миналото на сградата като баня се разчита и от площада. Вътре музеят насочва вниманието към градската история на София."
+    },
+    "zh": {
+      "name": "中央矿泉浴场与索菲亚历史博物馆",
+      "intro": "索菲亚地区历史博物馆设在旧公共浴场内，外墙饰有彩色陶瓷。",
+      "tip": "先在班斯基广场看立面，再进馆看城市历史展。",
+      "detail": "即使只在广场停留，也能从建筑读出这里曾是浴场。进馆后，叙事重点转到索菲亚的城市发展。"
+    }
+  },
+  {
+    "slug": "largo",
+    "source": "https://en.wikipedia.org/wiki/Largo,_Sofia",
+    "address": "Nezavisimost Sq",
+    "kind": "exterior",
+    "photo": "https://commons.wikimedia.org/wiki/File:Party_House%2C_Sofia_%28by_Pudelek%29.JPG",
+    "en": {
+      "name": "Sofia Largo",
+      "intro": "The civic ensemble around Independence Square is framed by monumental mid-century buildings.",
+      "tip": "Compare the street-level facades with the archaeological level visible beneath the square.",
+      "detail": "Separate the two levels in your plans: the civic buildings are best seen from the square, while ancient Serdica is approached through lower pedestrian passages."
+    },
+    "bg": {
+      "name": "Ларгото",
+      "intro": "Ансамбълът около площад „Независимост“ е оформен от монументални сгради от средата на XX век.",
+      "tip": "Сравнете фасадите на уличното ниво с археологическото ниво под площада.",
+      "detail": "Разделете двете нива в маршрута: обществените сгради се виждат от площада, а към антична Сердика се стига през долните пешеходни проходи."
+    },
+    "zh": {
+      "name": "索菲亚拉尔戈建筑群",
+      "intro": "独立广场周围的公共建筑群以 20 世纪中叶的纪念性建筑为主。",
+      "tip": "对照地面街景和广场下方可见的考古层。",
+      "detail": "游览时把两层分开走。地面广场适合看公共建筑，古塞尔迪卡遗迹从下层步行通道进入。"
+    }
+  },
+  {
+    "slug": "lions-bridge",
+    "source": "https://en.wikipedia.org/wiki/Lions%27_Bridge,_Sofia",
+    "address": "Maria Luiza Blvd at Slivnitsa Blvd",
+    "kind": "bridge",
+    "photo": "https://commons.wikimedia.org/wiki/File:Lion%27s_Bridge%2C_Sofia_1.jpg",
+    "en": {
+      "name": "Lions Bridge",
+      "intro": "Four lions watch over the bridge crossing the Vladayska River north of the old centre.",
+      "tip": "Use the pedestrian areas to compare the lion figures and continue south towards the market hall.",
+      "detail": "The bridge gave its name to the nearby metro station. It makes a convenient starting point for a southbound walk along Maria Luiza Boulevard."
+    },
+    "bg": {
+      "name": "Лъвов мост",
+      "intro": "Четири лъва пазят моста над Владайската река северно от стария център.",
+      "tip": "Сравнете фигурите от пешеходните зони и продължете на юг към Халите.",
+      "detail": "Мостът дава името си на близката метростанция. Оттук е удобно да започнете разходка на юг по бул. „Мария Луиза“."
+    },
+    "zh": {
+      "name": "狮桥",
+      "intro": "四只狮子守在老城北侧跨越弗拉代斯卡河的桥上。",
+      "tip": "从人行区看不同位置的狮像，再沿街向南走到中央市场。",
+      "detail": "附近地铁站以这座桥命名。适合从这里起步，沿玛丽亚·路易莎大道一路向南。"
+    }
+  },
+  {
+    "slug": "sveti-sedmochislenitsi",
+    "source": "https://en.wikipedia.org/wiki/Sveti_Sedmochislenitsi_Church",
+    "address": "25 Graf Ignatiev St",
+    "kind": "church",
+    "photo": "https://commons.wikimedia.org/wiki/File:SvetiSedmochislenitsiChurch-Sofia-3.jpg",
+    "en": {
+      "name": "Church of the Seven Saints",
+      "intro": "The Orthodox church incorporates the former Black Mosque, transformed at the start of the twentieth century.",
+      "tip": "Walk around the small garden to compare the dome with the later entrance and bell tower.",
+      "detail": "Its garden setting gives you enough distance to read the building’s silhouette. The conversion brought a new Orthodox use to an older Ottoman structure."
+    },
+    "bg": {
+      "name": "Храм „Свети Седмочисленици“",
+      "intro": "Православният храм включва бившата Черна джамия, преустроена в началото на XX век.",
+      "tip": "Обиколете малката градина, за да сравните купола с по-късните вход и камбанария.",
+      "detail": "Градината осигурява достатъчно разстояние, за да видите силуета. Преустройството придава православна функция на по-старата османска сграда."
+    },
+    "zh": {
+      "name": "七圣人教堂",
+      "intro": "这座东正教堂由原黑清真寺改建，工程发生在 20 世纪初。",
+      "tip": "绕小花园一周，对照穹顶与后来增建的入口和钟楼。",
+      "detail": "花园提供了足够的退距，能看清整座建筑的轮廓。改建把早先的奥斯曼建筑转为东正教场所。"
+    }
+  },
+  {
+    "slug": "slaveykov-square",
+    "source": "https://en.wikipedia.org/wiki/Slaveykov_Square",
+    "address": "Petko R. Slaveykov Sq",
+    "kind": "exterior",
+    "photo": "https://commons.wikimedia.org/wiki/File:Petko_and_his_son_Pencho_Slaveykov.jpg",
+    "en": {
+      "name": "Slaveykov Square",
+      "intro": "The literary square is named for writers Petko and Pencho Slaveykov, commemorated by the seated sculpture.",
+      "tip": "Find the writers’ bench and continue along Graf Ignatiev Street, keeping clear of the tram tracks.",
+      "detail": "The square sits directly on the Graf Ignatiev walking route. Stop at the sculpture, then continue on the pavement beside the tram corridor for the Seven Saints church."
+    },
+    "bg": {
+      "name": "Площад „Славейков“",
+      "intro": "Литературният площад носи имената на писателите Петко и Пенчо Славейков, изобразени в седналата скулптурна група.",
+      "tip": "Намерете пейката на писателите и продължете по „Граф Игнатиев“, далеч от трамвайните релси.",
+      "detail": "Площадът е на пешеходния маршрут по „Граф Игнатиев“. Спрете при скулптурата и продължете по тротоара покрай трамвая към „Свети Седмочисленици“."
+    },
+    "zh": {
+      "name": "斯拉韦伊科夫广场",
+      "intro": "广场以作家佩特科和彭乔·斯拉韦伊科夫父子命名，两人以坐姿雕像留在这里。",
+      "tip": "找到作家长椅后沿格拉夫·伊格纳季耶夫街继续走，避开电车轨道。",
+      "detail": "广场就在格拉夫·伊格纳季耶夫街步行线上。看完雕像，沿电车通道旁的人行道继续走就可接七圣人教堂。"
+    }
+  },
+  {
+    "slug": "national-palace-of-culture",
+    "source": "https://en.wikipedia.org/wiki/National_Palace_of_Culture",
+    "address": "1 Bulgaria Sq",
+    "kind": "exterior",
+    "photo": "https://commons.wikimedia.org/wiki/File:National_Palace_of_Culture_%2823997858848%29.jpg",
+    "en": {
+      "name": "National Palace of Culture",
+      "intro": "The angular congress and concert complex stands at the southern end of central Vitosha Boulevard.",
+      "tip": "Use the fountain axis for an exterior photograph and check the event hall and door number before attending a show.",
+      "detail": "The complex opened in 1981. The plaza is useful for orientation before a concert because the venue contains multiple halls and approaches."
+    },
+    "bg": {
+      "name": "Национален дворец на културата",
+      "intro": "Ъгловатият конгресен и концертен комплекс е в южния край на централната част на бул. „Витоша“.",
+      "tip": "Снимайте сградата по оста на фонтаните и проверете залата и входа преди събитие.",
+      "detail": "Комплексът отваря през 1981 г. Площадът отпред помага за ориентация преди концерт, тъй като сградата има няколко зали и подхода."
+    },
+    "zh": {
+      "name": "国家文化宫",
+      "intro": "棱角鲜明的会议与演出建筑位于市中心维托沙大道南端。",
+      "tip": "沿喷泉轴线拍外观，去看演出前先核对厅号与入口号。",
+      "detail": "建筑群于 1981 年启用，内有多座厅室和不同入口。看演出前可先在广场辨认入场方向。"
+    }
+  },
+  {
+    "slug": "earth-and-man-museum",
+    "source": "https://en.wikipedia.org/wiki/Earth_and_Man_National_Museum",
+    "address": "4 Cherni Vrah Blvd",
+    "kind": "museum",
+    "photo": "https://commons.wikimedia.org/wiki/File:Earth_and_Man_Museum_Sofia_4.jpg",
+    "en": {
+      "name": "Earth and Man National Museum",
+      "intro": "Large crystal specimens are a highlight of this museum of minerals and raw materials.",
+      "tip": "Begin with the giant crystals and compare their shapes with smaller specimens in the cases.",
+      "detail": "This is an indoor collection near the European Union metro station. It works as a separate museum stop after the exterior walk around the Palace of Culture."
+    },
+    "bg": {
+      "name": "Национален музей „Земята и хората“",
+      "intro": "Големите кристални образци са акцент в музея на минералите и суровините.",
+      "tip": "Започнете с гигантските кристали и сравнете формите им с малките образци във витрините.",
+      "detail": "Закритата експозиция е близо до метростанция „Европейски съюз“. Подходяща е за самостоятелно посещение след разходката край НДК."
+    },
+    "zh": {
+      "name": "地球与人类国家博物馆",
+      "intro": "大型晶体标本是这座矿物与原材料博物馆的亮点。",
+      "tip": "先看巨型晶体，再到展柜对比小标本的形态。",
+      "detail": "展览设在室内，靠近欧洲联盟地铁站。看完国家文化宫外观后，可另留时间来这里参观。"
+    }
+  },
+  {
+    "slug": "military-history-museum",
+    "source": "https://en.wikipedia.org/wiki/National_Museum_of_Military_History_(Bulgaria)",
+    "address": "92 Cherkovna St (visitor entrance)",
+    "kind": "museum",
+    "photo": "https://commons.wikimedia.org/wiki/File:Missiles%2C_National_Museum_of_Military_History%2C_Bulgaria.jpg",
+    "en": {
+      "name": "National Museum of Military History",
+      "intro": "Indoor collections on Bulgarian military history complement the large outdoor display of vehicles and aircraft.",
+      "tip": "Choose outdoor displays first in clear weather and leave time for the indoor narrative afterwards.",
+      "detail": "The grounds and interior galleries are distinct parts of the visit. If you only have time for one, decide at the entrance and check the applicable ticket."
+    },
+    "bg": {
+      "name": "Национален военноисторически музей",
+      "intro": "Залите за българска военна история допълват голямата външна експозиция с машини и самолети.",
+      "tip": "При ясно време започнете с външната експозиция и оставете време за залите след това.",
+      "detail": "Дворът и залите са отделни части на посещението. Ако имате време само за едната, изберете при входа и проверете съответния билет."
+    },
+    "zh": {
+      "name": "国家军事历史博物馆",
+      "intro": "室内馆讲述保加利亚军事史，室外展区陈列车辆与飞机。",
+      "tip": "晴天先走室外展区，再留时间参观室内历史陈列。",
+      "detail": "室外场地与室内展厅是两部分。如果时间只够走一处，到入口先选路线并核对适用票种。"
+    }
+  },
+  {
+    "slug": "sofia-zoo",
+    "source": "https://en.wikipedia.org/wiki/Sofia_Zoo",
+    "address": "1 Chavdar Mutafov St",
+    "kind": "zoo",
+    "photo": "https://commons.wikimedia.org/wiki/File:EntranceSofiaZoo.JPG",
+    "en": {
+      "name": "Sofia Zoo",
+      "intro": "The city zoo has large grounds south of the centre, so a visit works better as a standalone outing.",
+      "tip": "Check the entrance map first and choose an area to start with according to your group’s interests.",
+      "detail": "Put the entrance and the return journey into your map before following paths inside. A shorter loop leaves room for breaks without needing to cover the whole site."
+    },
+    "bg": {
+      "name": "Софийски зоопарк",
+      "intro": "Зоопаркът южно от центъра има обширна територия и е подходящ за самостоятелна разходка.",
+      "tip": "Погледнете картата при входа и изберете първа зона според интересите на групата.",
+      "detail": "Отбележете входа и обратния път на картата, преди да тръгнете по алеите. Кратък кръг оставя време за почивки, без да обикаляте целия зоопарк."
+    },
+    "zh": {
+      "name": "索菲亚动物园",
+      "intro": "动物园在市中心以南，占地较大，适合单独安排一次游览。",
+      "tip": "进园先看地图，按同行者的兴趣选第一个区域。",
+      "detail": "进园前先在地图上标好入口和返程路线。带孩子可以只走短环线，给休息留出时间。"
+    }
+  },
+  {
+    "slug": "south-park",
+    "source": "https://commons.wikimedia.org/wiki/Category:South_Park,_Sofia",
+    "address": "Vitosha Blvd entrance",
+    "kind": "park",
+    "photo": "https://commons.wikimedia.org/wiki/File:South_Park%2CSofia_E1.jpg",
+    "en": {
+      "name": "South Park",
+      "intro": "Meadows and tree-lined routes make this southern park a longer green walk beyond the central boulevards.",
+      "tip": "Enter at the end of Vitosha Boulevard and use the main path for a simple out-and-back walk.",
+      "detail": "The park stretches between several residential areas, and its entrances are spread out. Save the Vitosha Boulevard approach when you choose a return route."
+    },
+    "bg": {
+      "name": "Южен парк",
+      "intro": "Поляните и сенчестите алеи превръщат парка южно от центъра в място за по-дълга зелена разходка.",
+      "tip": "Влезте откъм края на бул. „Витоша“ и следвайте главната алея за лесно връщане.",
+      "detail": "Паркът е между няколко жилищни квартала и входовете са раздалечени. Запазете подхода откъм бул. „Витоша“, когато планирате връщането."
+    },
+    "zh": {
+      "name": "索菲亚南公园",
+      "intro": "草地与林荫步道把市中心大道延伸为一段更长的绿地散步路线。",
+      "tip": "从维托沙大道尽头进入，沿主路往返，方向好辨认。",
+      "detail": "公园跨越数个住宅区，入口彼此相距较远。规划往返时，可先把维托沙大道一侧的入口存到地图上。"
+    }
+  },
+  {
+    "slug": "boyana-church",
+    "source": "https://en.wikipedia.org/wiki/Boyana_Church",
+    "address": "3 Boyansko Ezero St",
+    "kind": "museum",
+    "photo": "https://commons.wikimedia.org/wiki/File:Boyana_Church_2_TB.JPG",
+    "en": {
+      "name": "Boyana Church",
+      "intro": "This UNESCO World Heritage church is known for the expressive medieval frescoes painted in 1259.",
+      "tip": "Plan the timed interior visit first, then look at the building’s successive additions from the grounds.",
+      "detail": "The building grew in stages, which are visible in its exterior masonry. Give the fresco visit priority and use the grounds to look back at the different building phases."
+    },
+    "bg": {
+      "name": "Боянска църква",
+      "intro": "Тази църква от списъка на ЮНЕСКО е известна с изразителните средновековни стенописи от 1259 г.",
+      "tip": "Планирайте първо посещението на интериора, а после разгледайте различните строителни етапи отвън.",
+      "detail": "Сградата е строена на етапи, които личат в зидарията отвън. Дайте предимство на стенописите, а после разгледайте строителните части от двора."
+    },
+    "zh": {
+      "name": "博亚纳教堂",
+      "intro": "这座世界遗产教堂以 1259 年绘制、神态生动的中世纪壁画闻名。",
+      "tip": "先安排分时段的室内参观，再从院内观察不同时期的扩建部分。",
+      "detail": "外墙砌体能看出教堂的分期建造。先安排壁画参观，出来后再从院内对照各期建筑。"
+    }
+  }
+]

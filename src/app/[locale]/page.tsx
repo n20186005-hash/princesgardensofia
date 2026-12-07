@@ -11,6 +11,8 @@ import TicketsSection from '@/components/TicketsSection';
 import TransportSection from '@/components/TransportSection';
 import AmenitiesSection from '@/components/AmenitiesSection';
 import InfoSection from '@/components/InfoSection';
+import NearbySection from '@/components/NearbySection';
+import type { Locale } from '@/i18n/routing';
 import LandmarksSection from '@/components/LandmarksSection';
 import Gallery from '@/components/Gallery';
 import Reviews from '@/components/Reviews';
@@ -71,6 +73,7 @@ export default async function HomePage({
         <AmenitiesSection />
         <InfoSection />
         <LandmarksSection />
+        <NearbySection locale={locale as Locale} />
         <Gallery />
         <Reviews />
         <FAQSection />
